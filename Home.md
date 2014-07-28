@@ -4,7 +4,7 @@ I will adopt node module st to serve static content.
 
 | Deadline |  Activity  | Points | Notes |
 |----------|------------|--------|-------|
-| Jan 10   | Git        | 100    |       |
+| Jan 10   | [[Git]]    | 100    |       |
 | Jan 10   | Hello      | 100    |       |
 | Jan 10   | Code       | 100    |       |
 | Jan 10   | Assertions | 100    |       |
