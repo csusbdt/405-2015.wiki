@@ -94,8 +94,8 @@ Create a program in a file named equality.js that contains assertions that demon
 var assert = require('assert');
 
 // compare 0 and false
-assert(0 == false);
-assert(0 !== false);
+assert.ok(0 == false);
+assert.ok(0 !== false);
 
 // compare 1 and true
 assert(1 == true);
@@ -109,21 +109,15 @@ assert(1 !== true);
 The Node.js assert module has another useful assertion function named _throws_, which complains if an assertion is not thrown. The following program runs without any failure messages.
 
 ~~~~
-var assert = require('assert');
-
-function imgood() {
-  if (2 + 2 !== 4) {
-    throw new Error('Something\'s wrong.');
-  }
-}
+var assert = require('assert')
 
 function imbad() {
   throw new Error('I\'m bad.');
 }
 
-imgood();
 assert.throws(imbad);
-console.log('All tests passed.');
+
+console.log("All tests passed.");
 ~~~~
 
-Experiment with throwing instances of Error. Create file exceptions.js to document your work. Structure exceptions.js so that it does not display failure messages when run.
+Define a function named _divide_ that takes two arguments x and y.  Have the function return x divided by y.  If y equals zero, have the function throw an instance of Error. Create file exceptions.js that uses the _ok_ and _throws_ functions of the assert module verify that the function works as expected.  Have the program print "all tests passed" after all assertions are run.
