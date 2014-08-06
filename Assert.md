@@ -94,8 +94,8 @@ Create a program in a file named equality.js that contains assertions that demon
 var assert = require('assert');
 
 // compare 0 and false
-assert.ok(0 == false);
-assert.ok(0 !== false);
+assert(0 == false);
+assert(0 !== false);
 
 // compare 1 and true
 assert(1 == true);
@@ -120,4 +120,4 @@ assert.throws(imbad);
 console.log("All tests passed.");
 ~~~~
 
-Define a function named _divide_ that takes two arguments x and y.  Have the function return x divided by y.  If y equals zero, have the function throw an instance of Error. Create file exceptions.js that uses the _ok_ and _throws_ functions of the assert module verify that the function works as expected.  Have the program print "all tests passed" after all assertions are run.
+Define a function named _divide_ that takes two arguments x and y.  Have the function return x divided by y.  If y equals zero, have the function throw an instance of Error.  Write a program in file exceptions.js that uses the _ok_ and _throws_ functions of the assert module to verify that the function works as expected.  Have the program print "all tests passed" after all assertions are run.
