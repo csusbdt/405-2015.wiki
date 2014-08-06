@@ -33,3 +33,97 @@ The following program will terminate with no message.
     var assert = require('assert');
     assert(2 + 2 === 4);  // no message
 
+## Assignment folder
+
+Create folder <code>~/405/equal</code> to hold the results of your work on this assignment. When you are finished with this assignment, this folder should contain the following files.
+
+    equality.html
+    exception.js
+
+## Instructions
+
+Javascript has 2 equality operators: == and ===. The operator == tries to coerce its operands to the same type and then checks equality. The operator === does not try coercion. For example, the number 0 can be coerced into boolean false. As a result, the following expression evaluates to true.
+
+    0 == false  // true
+
+However, the following is false because === does no type coercion.
+
+    0 === false  // false
+
+The following program shows how to express this using assertion statements.
+
+~~~~
+var assert = require('assert');
+assert(0 == false);
+assert(!(0 === false));
+console.log("All tests passed.");
+~~~~
+
+We can simplify the last line of the above code with the knowledge that != is the negation of == and !== is the negation of ===.
+
+        assert(0 !== false);
+
+The following table contains pairs of expressions that you should investigate for type-coerced equality (== and !=) and strict equality (=== and !==). In the table LHS is left-hand side and RHS is right-hand side of the equality operator.
+
+| LHS | RHS |
+|-----|-----|
+| 0 | false |
+| 1 | true |
+| 3 | true |
+| 0 | null |
+| 0 | undefined |
+| 0 | "" |
+| 0 | '0' |
+| 0 | 'false' |
+| 3 | '3' |
+| true | 'true' |
+| false | 'false' |
+| null | false |
+| null | undefined |
+| null | 0 |
+| undefined | global.x1234 |
+| { x: 0 } | { x: 0 } |
+| 'a' | 'a' |
+| a where var a = 0; | b where var b = 0; |
+| c where var c = { x: 0 }; | d where var d = { x: 0 }; |
+| c where var c = { x: 0 }; | e where var e = c; |
+
+Create a program in a file named equality.js that contains assertions that demonstrate the type-coercing and non-type-coercing equality between each pair of expressions in the table. Your program would start as follows and continue to include 2 assertions for each row in the table.
+
+~~~~
+var assert = require('assert');
+
+// compare 0 and false
+assert(0 == false);
+assert(0 !== false);
+
+// compare 1 and true
+assert(1 == true);
+assert(1 !== true);
+
+// compare 3 and true
+// ...
+// ...
+~~~~
+
+The Node.js assert module has another useful assertion function named _throws_, which complains if an assertion is not thrown. The following program runs without any failure messages.
+
+~~~~
+var assert = require('assert');
+
+function imgood() {
+  if (2 + 2 !== 4) {
+    throw new Error('Something\'s wrong.');
+  }
+}
+
+function imbad() {
+  throw new Error('I\'m bad.');
+}
+
+imgood();
+assert.throws(imbad);
+console.log('All tests passed.');
+~~~~
+
+Experiment with throwing instances of Error. Create file exceptions.js to document your work. Structure exceptions.js so that it does not display failure messages when run.
