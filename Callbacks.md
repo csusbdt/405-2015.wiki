@@ -93,3 +93,57 @@ req.on('error', onError);
 
 As an exercise, refactor the above code so that the functions onData, onEnd and onError are replaced by their anonymous equivalents.  The resulting program should produce the same result.  Place your program in a file named _geturl.js_.  Test your program and debug as needed to get it to run correctly.
 
+## Callbacks That Take Errors
+
+A convention that many Node.js programmers follow is as follows: if a function that takes a callback can generate an error, then the first argument of the callback holds the error. This first argument, typically named err, is either set to null (in the case of no error) or set to an instance of Error (in the case of an error). If the function needs to return data to calling code, then it passes this as the second argument in the callback function. If there is no error, then the function calls the callback as follows.
+
+    cb(null, data);
+
+If there is no data to return, then the function calls the callback as follows.
+
+    cb(null);
+
+If there is an error, then the function calls the callback as follows.
+
+    cb(err);
+
+The first thing the calling code should do is check whether err is null.
+
+~~~~
+if (err) {
+    // Handle error.
+} else {
+    // Handle normal case.
+}
+~~~~
+
+Create file error.js to hold a program that illustrates these error handling conventions.  In error.js, define a function named divideby that illustrates the conventions just described. The following is a description of the divideby function that you should implement.
+
+~~~~
+function divideby(x, y, cb) {
+    // If y is zero, return an instance or Error in the first argument of cb.
+    // Otherwise, divide x by y and return the result in the second argument of cb
+    // and set the first argument to null to indicate no error.
+~~~~
+
+You also need test code that calls divideby.  Complete the following code and
+include in your program.
+
+~~~~
+divideby(6, 3, function(err, result) {
+    // Assert that err is null.
+    // Assert that result is 2.
+});
+
+divideby(6, 0, function(err, result) {
+    // Assert that err is not null.
+    // Assert that result is undefined.
+    // Assert that type of err.message is a string.
+});
+~~~~
+
+The function _Error_ is a constructor built into Javascript. To create an instance of Error, pass a string to it as follows.
+
+    new Error('Division by zero is undefined.');
+
+
