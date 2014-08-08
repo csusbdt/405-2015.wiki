@@ -44,6 +44,7 @@ __global-scope-1.js__
     global.x = 3;
     console.log(x); // 3
 
+<br>
 In browsers, top-level declarations create references with global scope. Examine the following when loaded in a browser.
 
 __global-scope-2.html__
@@ -55,6 +56,7 @@ __global-scope-2.html__
 </script>
 ~~~~
 
+<br>
 However, in Node.js, top-level declarations do not create references in global scope. To place a reference into global scope, you need to explicitly make the reference a property of the global object. To see this, create and run the following.
 
 __global-scope-2.js__
@@ -74,20 +76,24 @@ __process.js__
 
     console.log(process !== undefined); // true
 
+<br>
 The process object is useful for accessing environmental variables. Add the following to process.js and run to see that x is undefined.
 
     console.log(process.env.x);
 
+<br>
 Now run the code with the environmental variable x set to "Hello there.".
 
 _Under OS X and Linux ..._
 
     x="Hello there." node process
 
+<br>
 _Under Windows ..._
 
     set x="Hello there." &amp; node process
 
+<br>
 The ability to access environmental variables through process.env is useful for running a system with different parameters, such as database connection strings, passwords, URLs, etc. This allows developers to run the system in testing, staging and production environments without modifying the source code.
 
 If you have many variables to set, you can use a shell script to run the program and set each variable on it's own line using the system's line continuation character. As an example, suppose we wanted to run process.js with values set for variables x, y, z.
