@@ -113,6 +113,7 @@ Make the shell script executable.
 
     chmod +x run.sh
 
+<br>
 _Under Windows ..._
 
 Create a file named run.bat with the following contents.
@@ -124,6 +125,7 @@ set z=42                      ^
 node process
 ~~~~
 
+<br>
 Modify process.js to display x, y, and z. Execute your run script to test.
 
 ## Module scope
@@ -144,6 +146,7 @@ console.log(mod1.x === 3);
 console.log(mod1.y === undefined);
 ~~~~
 
+<br>
 Be careful with the above example. The line exports.x = x; adds an attribute named x to the object exports and copies the value 3 into it. The following example shows how this pattern can lead to unexpected results.
 
 __mod2.js__
@@ -156,6 +159,7 @@ exports.getX = function() {
 };
 ~~~~
 
+<br>
 __main2.js__
 
 ~~~~
@@ -164,6 +168,7 @@ console.log(mod2.x === 3);
 mod2.x = 10;
 console.log(mod2.getX() === 3); // true
 ~~~~
+<br>
 
 If we take x out of module scope, we get more intuitive code.
 
@@ -175,6 +180,7 @@ exports.getX = function() {
   return exports.x;
 };
 ~~~~
+<br>
 
 __main3.js__
 
@@ -184,6 +190,7 @@ console.log(mod3.x === 3);
 mod3.x = 10;
 console.log(mod3.getX() === 10); // true
 ~~~~
+<br>
 
 Although more intuitive, the code is still not well designed for any purpose I can think of other than illustrating module scope. If you're going to expose x to code outside the module, there's no reason to have a getX function.
 
@@ -211,6 +218,7 @@ test();
 console.log(x === 10);
 console.log(y === 2);
 ~~~~
+<br>
 
 ## Closure scope
 
@@ -231,6 +239,7 @@ var getX = getGetXFunction();
 
 console.log(getX() === 3);
 ~~~~
+<br>
 
 The code demonstrates that variable x is only visible to getX. The variable x has closure scope in this example.
 
@@ -248,6 +257,7 @@ console.log(typeof(x) === 'undefined');
 
 console.log(getX() === 3);
 ~~~~
+<br>
 
 In both of the above examples x is hidden from all code except the function getX. The following shows how multiple functions would have access to x.
 
@@ -270,6 +280,7 @@ console.log(obj.getNegativeX() === -3);
 obj.setX(4);
 console.log(obj.getX() === 4);
 ~~~~
+<br>
 
 This last example shows how to construct what would be called a singleton in languages that use classes, such as Java, C#, PHP, Python, and C++. A singleton is a class that is intended to be instantiated once in a program.
 
