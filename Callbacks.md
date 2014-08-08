@@ -63,3 +63,33 @@ Study the following documentation to understand the above code.
 * http://nodejs.org/api/http.html#http_http_incomingmessage
 * http://nodejs.org/api/stream.html#stream_class_stream_readable
 
+## Anonymous Functions
+
+Javascript allows the use of anonymous functions, which allows you to use a function definition in place of a reference to a function.  The following code shows how to rewrite the program in the previous section so that an anonymous function is used rather than the named function _onResponse_.
+
+~~~~
+var http = require('http');
+
+function onData(chunk) {
+        console.log("Got a chunk of data of size " + chunk.length);
+}
+
+function onEnd() {
+        console.log("Response message received in full.");
+}
+
+function onError(e) {
+        console.log("Got error: " + e.message);
+}
+
+var req = http.get("http://www.google.com/index.html", function(res) {
+        console.log("Response status code: " + res.statusCode);
+        res.on('data', onData);
+        res.on('end' , onEnd);
+});
+
+req.on('error', onError);
+~~~~
+
+As an exercise, refactor the above code so that the functions onData, onEnd and onError are replaced by their anonymous equivalents.  The resulting program should produce the same result.  Place your program in a file named _geturl.js_.  Test your program and debug as needed to get it to run correctly.
+
