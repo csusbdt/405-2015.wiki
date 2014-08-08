@@ -146,4 +146,29 @@ The function _Error_ is a constructor built into Javascript. To create an instan
 
     new Error('Division by zero is undefined.');
 
+## Module
 
+Create a module named _util.js_ that exports a function named _geturl_
+that implements the logic in the geturl function you placed in geturl.js 
+from an earlier point in this assignment.
+Create another file named _main.js_ that contains the following test code for the
+geturl function in your util module.
+
+~~~~
+var util = require('./util');
+
+util.geturl('http://www.google.com/index.html', function(err, content) {
+        if (err) {
+                console.log(err);
+        } else {
+                console.log(content);
+        }
+});
+~~~~
+
+Notice that the callback the geturl takes follows the error convention described above.
+Also notice that the callback takes as its second argument the content that was
+retrieved from the url.
+
+Rework the geturl function of the util module so it works correctly with the
+test code provided above.  Do not change the test code provided.
