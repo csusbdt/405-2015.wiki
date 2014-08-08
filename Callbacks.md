@@ -29,14 +29,7 @@ The purpose of this assignment is to better understand how callbacks are used in
 
 ## Reading
 
-Read:
-
-* http://nodejs.org/api/http.html#http_http_request_options_callback
-* http://nodejs.org/api/http.html#http_event_response
-* http://nodejs.org/api/http.html#http_http_incomingmessage
-* http://nodejs.org/api/stream.html#stream_class_stream_readable
-
-Study:
+The following code shows how to retrieve data from a server using the HTTP communications protocol. The code illustrates callbacks.
 
 ~~~~
 var http = require('http');
@@ -62,3 +55,11 @@ function onError(e) {
 var req = http.get("http://www.google.com/index.html", onResponse);
 req.on('error', onError);
 ~~~~
+
+Study the following documentation to understand the above code.
+
+* http://nodejs.org/api/http.html#http_http_request_options_callback
+* http://nodejs.org/api/http.html#http_event_response
+* http://nodejs.org/api/http.html#http_http_incomingmessage
+* http://nodejs.org/api/stream.html#stream_class_stream_readable
+
