@@ -1,5 +1,3 @@
-See [old assignment](http://csusbdt.github.io/405-2014/assignments/cb.html).
-
 ## Overview
 
 At any given moment, a server program may be required to handle requests from several connecting clients simultaneously. Handling these requests typically requires access to resources through relatively slow file and socket input/output (I/O) streams. We say that server processes are I/O bound because most of the time is spent waiting on I/O operations to complete.
