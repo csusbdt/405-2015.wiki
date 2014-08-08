@@ -27,6 +27,16 @@ Node.js provides a single-threaded environment with a non-blocking API. This mea
 
 The purpose of this assignment is to better understand how callbacks are used in Javascript.
 
+## Assignment folder
+
+Create folder _~/405/callback_ to hold the results of your work on this assignment. 
+When you are finished with this assignment, this folder should contain the following files.
+
+* geturl.js
+* error.js
+* util.js
+* main.js
+
 ## Reading
 
 The following code shows how to retrieve data from a server using the HTTP communications protocol. The code illustrates callbacks.
