@@ -36,6 +36,7 @@ __global-scope-1.html__
 </script>
 ~~~~
 
+
 Contrast this with the following Node.js script. Put the following in a file named global-scope-1.js and run it with command node global-scope-1.js.
 
 __global-scope-1.js__
