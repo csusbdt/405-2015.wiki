@@ -59,13 +59,16 @@ function requestListener(req, res) {
     res.end('Not found.');
   }
 }
-The above code returns the hello string only for requests for the root resource, which is named by a single slash in the url component of the HTTP request message. For all other requests, the code returns a machine readable status code of 404 and a human readable message not found in the body of the response message.
+
+The above code returns the hello string only for requests for the root resource, which is named by a single slash in the url component of the HTTP request message. For all other requests, the code returns a machine readable status code of 404 and a human readable message in the body of the response message explaining that the resource was _not found_.
 
 Note that the default status code that Node.js will return is 200. That's the reason we didn't specify this when returning the hello string. We could have written the code as follows to be more explicit.
 
-res.writeHead(200);
-res.end('hello');
-Anonymous functions
+    res.writeHead(200);
+    res.end('hello');
+
+## Anonymous functions
+
 In Javascript, functions are objects and are commonly treated as such, especially in the form of callback functions where they are passed in as arguments.
 
 When you read documentation and look at code samples, you will also commonly see unnamed functions used directly in code where they are defined. Because they are defined without a name, they are called anonymous functions.
@@ -74,6 +77,7 @@ Anonymous functions are named by the functions that take them as arguments, but 
 
 In documentation and articles, you might see the server code presented above written with an anonymous function as follows.
 
+~~~~
 server.on('request', function (req, res) {
   console.log('Handling request for ' + req.url);
   if (req.url === '/') {
@@ -84,15 +88,18 @@ server.on('request', function (req, res) {
     res.end('Not found.');
   }
 });
+
 The definition of the function that was formerly named requestListener is passed directly as an argument to the on function without the need of assigning a name to it.
 
-Modify your code so that your request handler is passed into the on function as an anonymous function.
+Modify your code so that your request handler is passed into the _on_ function as an anonymous function.
 
-Error handling
+## Error handling
+
 The material for this section comes from the Domain section of the Node.js documentation. According to this documentation, when Javascript throws an error, the virtual machine may start to leak memory and result in other problems. For this reason, we should avoid writing code that relies on exceptions being thrown as part of its normal operation.
 
 The issue with a Node.js Web server is that an uncaught exception will shut down the process, which shuts off service to all clients as soon as a single uncaught exception occurs. To avoid loss of service, we should catch and report the exception without shutting down the process. The following code demonstrates a way to do this using Domains.
 
+~~~~
 var http = require('http');
 var domain = require('domain');
 
@@ -127,22 +134,29 @@ server.on('request', function(req, res) {
 });
 
 server.listen(5000);
+~~~~
+
 Any errors thrown while handling a given request will be caught by a domain object specific to the request in order to avoid halting the server.
 
 Replace main.js with the above version of the server code and test that it runs correctly.
 
-At this point, we have only verified that the server works correctly when there is not error. We will now create a test to see that our error catching code works by artificially throwing an error for every other request for the root resource. Start by making a copy of main.js; call the new file test_domain.js.
+At this point, we have only verified that the server works correctly when there is no error. We will now create a test to see that our error catching code works by artificially throwing an error for every other request for the root resource. Start by making a copy of main.js; call the new file test_domain.js.
 
 In test_domain.js, declare a variable that we will use to toggle between throwing and not throwing an error.
 
-var throwError = true;
+    var throwError = true;
+
 Use the following code as a guide on how to throw an error for every other request for the root resource.
 
+~~~~
 if (req.url === '/') {
   throwError = !throwError;
   if (throwError) throw new Error("I'm bad.");
 ...
+~~~~
+
 Run test_domain.js and verify that the server toggles between returning a normal response and an error response. Do this by clicking the browser's refresh button.
 
-Refactor
+## Refactor
+
 In main.js, simplify handleRequest by moving the 404 response code into a function named replyNotFound. Use the implementation of replyError as a model.
