@@ -50,6 +50,7 @@ Your browser may send 2 requests, one for / and the other for /favicon.ico. The 
 
 Replace your request handling function with the following code.
 
+~~~~
 function requestListener(req, res) {
   console.log('Handling request for ' + req.url);
   if (req.url === '/') {
@@ -59,6 +60,7 @@ function requestListener(req, res) {
     res.end('Not found.');
   }
 }
+~~~~
 
 The above code returns the hello string only for requests for the root resource, which is named by a single slash in the url component of the HTTP request message. For all other requests, the code returns a machine readable status code of 404 and a human readable message in the body of the response message explaining that the resource was _not found_.
 
