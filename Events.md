@@ -1,6 +1,6 @@
 ## Overview
 
-The purpose of this assignment is to better understand events in Node.js.
+The purpose of this assignment is to better understand [events in Node.js](http://nodejs.org/api/all.html#all_events).
 
 Events in server-side Node.js are different than events in client-side Web pages, which you also need to learn about, but are not covered in this assignment.
 
