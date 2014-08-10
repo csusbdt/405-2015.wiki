@@ -20,6 +20,9 @@ The static folder will contain the following files.
 * image.png
 * _any other static resources that you add to your application_
 
+As a starting point, these files can be copied over from the caching assignment.
+Rename app.html to index.html.
+
 ## Instructions
 
 Install [st](https://github.com/isaacs/st) into the root folder of your repository.  Use the following steps from a terminal window.
@@ -29,4 +32,12 @@ Install [st](https://github.com/isaacs/st) into the root folder of your reposito
 
 The above command will create a folder named _node\_modules_ to store modules that are retrieved through npm. 
 When you run node from within ~/405/static, it will search upward to find the st module stored at ~/405/node_modules/st.
+
+Modify main.js so that requests for static files are handled by st and requests for /message
+are still handled by your message module.  
+St is documented in a README.md file in its source code repository;
+you should refer to this to solve this problem.
+
+Make sure that your solution only relies on st and does not rely on any other module.
+In particular, do not use express.
 
