@@ -37,7 +37,7 @@ When you run node from within ~/405/static, it will search upward to find the st
 
 Modify main.js so that requests for static files are handled by st and requests for /message
 are still handled by your message module.
-St is documented in a README.md file in its source code repository;
+The st module is documented in a README.md file in its source code repository;
 you should refer to this to solve this problem.
 
 Make sure that your solution only relies on st and does not rely on any other module.
