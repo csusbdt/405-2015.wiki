@@ -17,7 +17,7 @@ Create a directory named json for the work you do for this assignment. At the en
 
 You should start the assignment by making a copy of all the files from the Ajax assignment. This will be the starting point for your experiments.
 
-Read about the JSON data representation format.
+Read about [the JSON data representation format](http://json.org/).
 
 Modify message.js so that it returns the message data in the following JSON format.
 
