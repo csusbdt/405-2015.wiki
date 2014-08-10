@@ -1,7 +1,5 @@
 I will derive the following from [last year](http://csusbdt.github.io/405-2014/schedule.html)
 
-I will adopt node module st to serve static content.
-
 | Deadline |    Activity    | Points | Notes |
 |----------|----------------|--------|-------|
 | Jan 10   | [[Git]]        | 20     |       |
