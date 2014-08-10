@@ -64,6 +64,6 @@ There are many ways to return the image from the server, but for this assignment
 
 When you send your image data to the client, set the Content-Type to image/png.
 
-Similar to the root module, the image module will have an init function that reads file contents into memory when the server starts. Add code to the main module so that the init functions of the root and image modules run in parallel. Also, make sure that you do not start listening to connection requests until both init function complete. You should review the parallel code you developed for the callbacks assignment to help you solve this problem. By running the init functions in parallel, your server will be ready to process requests as early as possible.
+Similar to the root module, the image module will have an init function that reads file contents into memory when the server starts.
 
 Run and test with a browser.
