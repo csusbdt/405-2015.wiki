@@ -6,13 +6,19 @@ This purpose of this assignment is to show how to use the Node Package Manager (
 
 Create folder ~/405/static to store the files you create for this assignment.  Note that you will also indirectly create folder ~/405/node_modules as a result of running npm as explained below.
 
-The static folder will contain the following files when you have completed this assignment.
+The static folder will contain the following files and folder when you have completed this assignment.
 
-* app.html
 * main.js
 * message.js
 * request.js
 * response.js
+* static (a folder)
+
+The static folder will contain the following files.
+
+* index.html
+* image.png
+* _any other static resources that you add to your application_
 
 ## Instructions
 
