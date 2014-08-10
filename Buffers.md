@@ -94,6 +94,6 @@ Test the server code and debug so that it runs correctly.
 
 Node.js uses [chunked encoding](http://en.wikipedia.org/wiki/Chunked_transfer_encoding) by default to send data in the body of HTTP messages. Run your server and verify this with the Web developer tools available for your browser. A good place to learn about how to use the developer tools built into Chrome is [the Dev-tools course on Code School](http://discover-devtools.codeschool.com/). If you are using a different browser, you will need to locate similar documentation and spend time to learn how to use its Web developer tools.
 
-It is essential to learn Web developer tools for at least one browser.
+_It is essential to learn Web developer tools for at least one browser._
 
 The alternative to sending data with chunked encoding is to set a Content-Length header. The content length header tells the receiving end exactly how many bytes are included in the body of the HTTP message. Research the HTTP Content-Length header and then modify the root module to send the content type instead of the chunked encoding. I will evaluate your work on this assignment by whether your server code runs correctly with the Content-Length header and satisfies the code readability criteria described in the syllabus.
