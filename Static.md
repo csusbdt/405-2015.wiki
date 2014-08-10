@@ -10,8 +10,6 @@ The static folder will contain the following files and folder when you have comp
 
 * main.js
 * message.js
-* request.js
-* response.js
 * static (a folder)
 
 The static folder will contain the following files.
@@ -22,8 +20,11 @@ The static folder will contain the following files.
 
 As a starting point, these files can be copied over from the caching assignment.
 Rename app.html to index.html.
-Do not copy over root.js and image.js; you do not need these modules
+Do not copy over request.js, response.js, root.js and image.js; you do not need these modules
 and so they should be omitted.
+Later in the course, we will use modules named request and response
+to contain functions that are useful to multiple request handlers;
+so you will see these again, but they will not contain different code.
 
 ## Instructions
 
