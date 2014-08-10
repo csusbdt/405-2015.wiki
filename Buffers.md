@@ -2,7 +2,7 @@
 
 The purpose of this assignment is to learn how to use the Node.js Buffer class to work with chunks of raw data. In this assignment, we create an instance of Buffer to hold the data for a string that is defined in code. In later assignments, the contents of buffers will come from files.
 
-To better understand this assignment, you should read the Node.js documentation on buffers.
+To better understand this assignment, you should read [the Node.js documentation on buffers](http://nodejs.org/api/all.html#all_buffer).
 
 ## Assignment folder
 
@@ -84,7 +84,7 @@ However, our code is explicit about the encoding as a form of documentation.
 
 We use the name body to store the string because it will comprise the body of the HTTP message sent to the browser.
 
-When we return the message data to clients, we include a header that indicates the data is of type text/plain. You should read Internet Media Types to become familiar with this concept and the standard media type labels such as text/plain, text/html, image/png, application/json, etc.
+When we return the message data to clients, we include a header that indicates the data is of type text/plain. You should read [Internet Media Types](http://en.wikipedia.org/wiki/Internet_media_type) to become familiar with this concept and the standard media type labels such as text/plain, text/html, image/png, application/json, etc.
 
 Following the content type name is a semicolon followed by charset=UTF-8. When sending character data such as text/plain and text/html, the browser needs to know which character set should be used to map byte values to characters. The default character set for strings sent over HTTP is UTF-8, which is a variable length representation of characters. Other character sets are common in other situations. For example, Java programs represent strings internally using the UTF-16 encoding, which is a fixed-length encoding. Javascript uses it own character encoding that is mostly identical to UTF-8 with exceptions for some uncommon characters.
 
@@ -92,7 +92,7 @@ Although UTF-8 is the encoding normally assumed by browsers if not otherwise spe
 
 Test the server code and debug so that it runs correctly.
 
-Node.js uses chunked encoding by default to send data in the body of HTTP messages. Run your server and verify this with the Web developer tools available for your browser. A good place to learn about how to use the developer tools built into Chrome is the Dev-tools course on Code School. If you are using a different browser, you will need to locate similar documentation and spend time to learn how to use its Web developer tools.
+Node.js uses [chunked encoding](http://en.wikipedia.org/wiki/Chunked_transfer_encoding) by default to send data in the body of HTTP messages. Run your server and verify this with the Web developer tools available for your browser. A good place to learn about how to use the developer tools built into Chrome is [the Dev-tools course on Code School](http://discover-devtools.codeschool.com/). If you are using a different browser, you will need to locate similar documentation and spend time to learn how to use its Web developer tools.
 
 It is essential to learn the Web developer tools for at least one browser.
 
