@@ -6,7 +6,7 @@ To better understand this assignment, you should read [the Node.js documentation
 
 ## Assignment folder
 
-Create a directory named buf in your repository to hold the work for this assignment. When you complete this assignment, the contents of this folder will be the following.
+Create a directory named _buf_ in your repository to hold the work for this assignment. When you complete this assignment, the contents of this folder will be the following.
 
 * main.js
 * root.js
