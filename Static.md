@@ -4,7 +4,11 @@ This purpose of this assignment is to show how to use the Node Package Manager (
 
 ## Assignment Folder
 
-Create folder ~/405/static to store the files you create for this assignment.
+Create folder ~/405/static to store the files you create for this assignment.  Note that you will also indirectly create folder ~/405/node_modules as a result of running npm as explained below.
+
+The static folder will contain the following files when you have completed this assignment.
+
+* ???
 
 ## Instructions
 
