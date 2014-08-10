@@ -28,6 +28,8 @@ Create a directory named cache for the work you do for this assignment. At the e
 * root.js
 * image.png
 
+Most of these files can be copied over from the json assignment and modified as required.
+
 ## Experiment with ETags
 
 Servers can optionally return an ETag header for objects they return to requesting clients. The ETag header contains a string that identifies the version of the object being returned. In this section, you will perform experiments with curl to get a better understanding of how ETags work.
