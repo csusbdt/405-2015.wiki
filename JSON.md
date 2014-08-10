@@ -33,7 +33,7 @@ var body = new Buffer(responseString, 'utf-8');
 
 Change the content-type header in the reply message to application/json without specifying charset.
 
-I believe you should omit the charset specification when returning JSON data; see this Stackoverflow discussion.
+You should omit the charset specification when returning JSON data; see [this Stackoverflow discussion](http://stackoverflow.com/questions/13096259/can-charset-parameter-be-used-with-application-json-content-type-in-http-1-1).
 
 On the client side you should convert the JSON string to a Javascript object and then extract the message data from this object. The following shows how to do this.
 
