@@ -55,3 +55,14 @@ In main.js, use the following code to redirect requests for / to /index.html.
     });
     res.end();
 
+When you create an instance of st to handle your static content,
+make sure that it uses caching and keeps static files resident in memory.
+
+Also, make sure that st serves content from the top level in urls / and not from /static.
+This means you should first check if the incoming request is for /message,
+in which case you let your message module handle the request.
+If the incoming request is for /, then redirect the browser to /index.html.
+(See code give above.)
+If the incoming request is not for /message or for /, then let st handle the request.
+This means requests for your image will be done with /image.png
+and not with /static/image.png.
