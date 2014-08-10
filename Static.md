@@ -8,7 +8,11 @@ Create folder ~/405/static to store the files you create for this assignment.  N
 
 The static folder will contain the following files when you have completed this assignment.
 
-* ???
+* app.html
+* main.js
+* message.js
+* request.js
+* response.js
 
 ## Instructions
 
