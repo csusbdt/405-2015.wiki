@@ -22,6 +22,8 @@ The static folder will contain the following files.
 
 As a starting point, these files can be copied over from the caching assignment.
 Rename app.html to index.html.
+Do not copy over root.js and image.js; you do not need these modules
+and so they should be omitted.
 
 ## Instructions
 
@@ -34,10 +36,21 @@ The above command will create a folder named _node\_modules_ to store modules th
 When you run node from within ~/405/static, it will search upward to find the st module stored at ~/405/node_modules/st.
 
 Modify main.js so that requests for static files are handled by st and requests for /message
-are still handled by your message module.  
+are still handled by your message module.
 St is documented in a README.md file in its source code repository;
 you should refer to this to solve this problem.
 
 Make sure that your solution only relies on st and does not rely on any other module.
 In particular, do not use express.
+
+Use the folder named _static_ as described above to hold all files that will be made public.
+Rename app.html to index.html and store in the static folder.
+Put image.png and any other static files (other images, css, etc.) in the static folder.
+
+In main.js, use the following code to redirect requests for / to /index.html.
+
+    res.writeHead(302, {
+        'Location': '/index.html'
+    });
+    res.end();
 
