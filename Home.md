@@ -16,7 +16,7 @@ I will adopt node module st to serve static content.
 | Jan 10   | [[File]]       | 100    |       |
 | Jan 10   | [[Ajax]]       | 100    |       |
 | Jan 10   | [[JSON]]       | 100    |       |
-| Jan 10   | Curl       | 100    |       |
+| Jan 10   | [[Curl]]       | 100    |       |
 | Jan 10   | Caching    | 100    |       |
 | Jan 10   | [[Static]] | 100    |       |
 | Jan 10   | SQL        | 100    |       |
