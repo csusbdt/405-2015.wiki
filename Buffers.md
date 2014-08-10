@@ -82,7 +82,7 @@ In root.js, we create a buffer object to store a string in the UTF-8 character e
 
 However, our code is explicit about the encoding as a form of documentation.
 
-We use the name body to store the string because it will comprise the body of the HTTP message sent to the browser.
+We use the name _body_ to store the string because it will comprise the body of the HTTP message sent to the browser.
 
 When we return the message data to clients, we include a header that indicates the data is of type text/plain. You should read [Internet Media Types](http://en.wikipedia.org/wiki/Internet_media_type) to become familiar with this concept and the standard media type labels such as text/plain, text/html, image/png, application/json, etc.
 
