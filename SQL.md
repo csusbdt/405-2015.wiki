@@ -71,6 +71,8 @@ make install
 ~/postgres/bin/pg_ctl  -D ~/postgres/data/ stop 
 ~~~~
 
+## Create Database
+
 After starting the server, run the following in a terminal window to 
 create a database named _gift_.
 
@@ -78,31 +80,24 @@ create a database named _gift_.
 
 ## Study
 
-To become familiar with the SQL language, read 
-<a href="http://www.postgresql.org/docs/9.3/static/index.html">the
-PostgreSQL documentation</a>.
-The following are the SQL operations used in this assignment.
+To become familiar with the SQL language, read [the PostgreSQL documentation](http://www.postgresql.org/docs/9.3/static/index.html).
 
-<ul>
-<li>create a database</li>
-<li>delete a database</li>
-<li>create a table</li>
-<li>insert a new row in a table</li>
-<li>get a row of data using a primary key</li>
-<li>update a row in a table based on a primary key</li>
-</ul>
-
-<p>
-Find and do a tutorial to learn the basics
-of SQL using the PostgreSQL database.
+Find and do a tutorial to learn the basics of SQL using the PostgreSQL database.
 The tutorial in 
-<a href="http://www.postgresql.org/docs/9.3/static/index.html">the
-PostgreSQL documentation</a>
+[the PostgreSQL documentation](http://www.postgresql.org/docs/9.3/static/index.html)
 may be sufficient.
-</p>
 
+The following are the SQL operations needed to complete the assignments in this course.
+Make sure that you cover these operations in your research.
 
-Insert Database Documents
+* create a database
+* delete a database
+* create a table
+* insert a new row in a table
+* get a row of data using a primary key
+* update a row in a table based on a primary key
+
+## Insert Database Documents
 
 In this section, we will practice inserting, replacing and deleting documents from a database named test. Use what you learned in the previous section to create a database named test.
 
