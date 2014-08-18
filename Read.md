@@ -8,6 +8,10 @@ This assignment builds on the ajax and sql assignments. In the ajax assignment, 
 
 Create folder ~/405/read to contain the work you do on this assignment.
 
+Copy your app server code from the static assignment to the read folder as a starting point.
+
+Test that the application is working correctly by visiting http://localhost:5000/ in a browser.
+
 ## Install Database Driver
 
 We will use a Node.js module named _pg_ to issue commands to the database and receiving their results.
@@ -18,15 +22,7 @@ Do the following to install the pg module.
 
 The above command stores the module inside the folder ~/405/node_modules that already exists in your repository.
 
-## Step One: Copy Existing Code
-
-Copy your app server code from the static assignment to the read folder as a starting point.
-
-Test that the application is working correctly by visiting http://localhost:5000/ in a browser.
-
-Start your PostgreSQL server if not already started.
-
-Step Two: Create Stubs
+## Step One: Create Stubs
 
 In this step we create a partially implemented module named db that provides a layer of abstraction between the request handlers and the database. The db module exports a single function named getMessage. We also modify message.js, the module that handles requests for the message. Actual interaction with the database will be done in a later step.
 
@@ -101,7 +97,9 @@ Also note that we need to create a Buffer object for each request. This is requi
 
 Test your implementation by running the server and testing with a browser.
 
-## Step Three: Write Test Database Creation Script
+## Step Two: Write Test Database Creation Script
+
+Start your PostgreSQL server if not already started.
 
 Create a database called _read_.
 
@@ -109,7 +107,7 @@ Create a database called _read_.
 
 Add commands to a file named _init.sql_ to create a table called _strings_ with two columns: a primary key column named _id_ of type varchar(255) and a column named _value_ of type _text_.  Add a command to insert a single row into this table with _id_ set to "message" and _value_ set to "the read assignment".
 
-## Step Four: Complete the Database Module
+## Step Three: Complete the Database Module
 
 Replace the stub code in db.js with the following code.
 
