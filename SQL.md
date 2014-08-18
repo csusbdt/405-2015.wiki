@@ -5,6 +5,8 @@ The purpose of this assignment is to learn about relational databases and how to
 ## Assignment Folder
 
 Create a folder named _sql_ for this assignment.
+When you have completed this assignment, you should have a single file in this folder
+named _examples.sql_.
 
 ## Setup
 
@@ -83,11 +85,20 @@ may be sufficient.
 The following are the SQL operations needed to complete the assignments in this course.
 Make sure that you cover these operations in your research.
 
-* create a database (Use <code>createdb [database-name]</code> from the command line.)
-* delete a database
 * create a table
+* delete a table
 * insert a new row in a table
 * get a row of data using a primary key
 * update a row in a table based on a primary key
+* delete a row from a table using a primary key
 
-Learn how to perform the above operations (except for creating a database) from within the psql command line client.
+Learn how to perform the above operations from within the psql command line client.
+
+To practice these operations, you need a database to work on.  The following shows how to create a database called _sam_ from the operating system command line.
+
+    createdb sam
+
+Create file ~/405/sql/examples.sql that contains a script that demonstrates the 6 operations listed above.
+You should be able to run this script as follows (assuming you created a database named _sam_).
+
+    psql -h localhost -d sam -f examples.sql
