@@ -18,7 +18,7 @@ I will derive the following from [last year](http://csusbdt.github.io/405-2014/s
 | Jan 10   | [[Caching]]    | 80     |       |
 | Jan 10   | [[Static]]     | 100    |       |
 | Jan 10   | [[SQL]]        | 100    |       |
-| Jan 10   | [[Read]]       | 100    |       |
+| Jan 10   | [[Read]]       |  60    |       |
 | Jan 10   | Gems       | 100    |       |
 | Jan 10   | Gift       | 100    |       |
 | Jan 10   | Mobile     | 100    |       |
