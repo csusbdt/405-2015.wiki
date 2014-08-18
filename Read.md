@@ -33,33 +33,33 @@ In this step we create a partially implemented module named db that provides a l
 Create ~/405/read/db.js with the following contents.
 
 ~~~~
-exports.getMessage = function(cb) {
+exports.getString = function(id, cb) {
   cb(null, Math.random() + '');
 };
 ~~~~
 
-The getMessage function is implemented as a stub for this intermediate step of development. The purpose of this function is to retrieve a message string from the database. If for whatever reason there is a problem getting this string, the callback function cb is called with an instance of Error as its sole argument. If there is no problem, then cb is called with null as its first argument and the message string as its second argument.
+The getString function is implemented as a stub for this intermediate step of development. The purpose of this function is to retrieve a message string from the database. If for whatever reason there is a problem getting this string, the callback function cb is called with an instance of Error as its sole argument. If there is no problem, then cb is called with null as its first argument and the message string as its second argument.
 
 We use the random number generator to simulate changing message data. The random function returns a number, which we convert to a string by concatenating with the empty string.
 
 There is one issue with the stub code for the getMessage function: it invokes the callback immediately. When interacting with the database, we will need to invoke asynchronous functions, which means we will return from getMessage before the callback cb is called. But our stub code returns from getMessage after the callback cb is called. As a result, the stub code might permit logic errors that could be caught at this point. The following code is an improved version of the stub code.
 
 ~~~~
-exports.getMessage = function(cb) {
+exports.getString = function(id, cb) {
   setTimeout(function() {
     cb(null, Math.random() + '');
   }, 4);
 };
 ~~~~
 
-The above version of getMessage has the function returning before the callback is invoked, which is the normal sequence of events with asynchronous functions.
+The above version of getString has the function returning before the callback is invoked, which is the normal sequence of events with asynchronous functions.
 
 Another improvement we can make is to alternate between returning an error and returning a message. This will test our error handling code. The following version of the stub code accomplishes this.
 
 ~~~~
 var error = false;
 
-exports.getMessage = function(cb) {
+exports.getString = function(id, cb) {
   setTimeout(function() {
     if (error) cb(new Error('database server error'));
     else cb(null, Math.random() + '');
@@ -68,14 +68,13 @@ exports.getMessage = function(cb) {
 };
 ~~~~
 
-With our database code stubbed out, we can now make changes to the message request handling code, which is in the message module. The following code is a rewrite of this module so that the getMessage function of the db module is used to get the message to return to the client.
+With our database code stubbed out, we can now make changes to the message request handling code, which is in the message module. The following code is a rewrite of this module so that the getString function of the db module is used to get the message to return to the client. 
 
 ~~~~
-var http = require('http');
 var db = require('./db');
 
 exports.handle = function(req, res) {
-  db.getMessage(function(err, message) {
+  db.getString(function(err, message) {
     if (err) {
       console.log(err.message);
       res.writeHead(500, 'server error');
@@ -114,78 +113,26 @@ Add commands to a file named _init.sql_ to create a table called _strings_ with 
 
 Replace the stub code in db.js with the following code.
 
+(On Windows, replace 'postgres://localhost/gift' with 'postgres://postgres@localhost/gift' in the following.)
+
 ~~~~
+var pg = require('pg');
 
-FROM HERE
+var url = 'postgres://localhost/gift'; // If on Windows, use 'postgres://postgres@localhost/gift'
 
-db.js
-var assert      = require('assert');
-var querystring = require('querystring');
-var http        = require('http');
-
-exports.getMessage = function(cb) {
-  var options = {
-      hostname: 'localhost',
-      auth: 'admin:1234',
-      port: 5984,
-      path: '/read/message',
-      method: 'GET'
-  };
-  send(options, function(err, data) {
-    if (err) {
-      console.log(err.message);
-      return cb(err);
-    }
-    if (data.text === undefined) {
-      throw new Error(
-        'text property missing from msg document.\n' + JSON.stringify(data)
-      );
-    }
-    cb(null, data.text);
-  });
-};
-
-// Send request and receive data (a Javascript object).
-// The options argument is the same as for http.request.
-// cb = function(err, data)
-function send(options, cb) {
-  var req;
-
-  // create request
-  req = http.request(options, function(res) {
-    var dataString;  // to be converted to Javascript object
-
-    // tell node how to convert received bytes to a Javascript string
-    res.setEncoding('utf8');
-
-    // accumulate data
-    res.on('data', function (chunk) {
-      if (dataString === undefined) dataString = chunk; else dataString += chunk;
-    });
-
-    // parse received data
-    res.on('end', function() {
-      var data;
-      try {
-        data = JSON.parse(dataString);
-      } catch (err) {
-        return cb(err);
+exports.getString = function(id, cb) {
+  pg.connect(url, function(err, client, done) {
+    if (err) return cb(err);
+    client.query('select value from strings where id = $1', [id], function (err, result) {
+      done();
+      if (err) return cb(err);
+      if (result.rows.length === 0) {
+        return cb(null, null);
       }
-      cb(null, data);
+      cb(null, result.rows[0]);
     });
   });
-
-  // register error listener
-  // pass error directly to callback
-  req.on('error', cb);
-
-  // send request
-  req.end();
 };
 ~~~~
 
-The db.getMessage function calls the send function, which calls the Node.js request function from the http module. The request function returns an instance of ClientRequest. This is used to send an HTTP message to the database server. So, in this part of our code, our Web server plays the role of a Web client.
-
-First, test that the browser gets the current message from our server and the server code runs without error.
-
-Second, while our server is running, run test_update.sh to set a different message. Then click on the make a request link to see that the new message is displayed to the user. Do this test without restarting the Web application server.
+Test that the browser gets the current message from our server and the server code runs without error.
