@@ -102,14 +102,21 @@ Also note that we need to create a Buffer object for each request. This is requi
 
 Test your implementation by running the server and testing with a browser.
 
-### Step Three: Write Test Database Creation Script
+## Step Three: Write Test Database Creation Script
 
-Use what you learned from the SQL assignment to modify the file createdb.sh to create a database called _read_. Insert a single document into this database with a property named _text_. This property should be set to the string "the read assignment". Also, specify the value message for the _id_ field so that we can identify this document in a straightforward way.
+Create a database called _read_.
 
-Modify test_update.sh so that it changes the message in the database to "the new message".
+    createdb read
 
-Step Four: Complete the Database Module
+Add commands to a file named _init.sql_ to create a table called _strings_ with two columns: a primary key column named _id_ of type varchar(255) and a column named _value_ of type _text_.  Add a command to insert a single row into this table with _id_ set to "message" and _value_ set to "the read assignment".
+
+## Step Four: Complete the Database Module
+
 Replace the stub code in db.js with the following code.
+
+~~~~
+
+FROM HERE
 
 db.js
 var assert      = require('assert');
@@ -175,6 +182,8 @@ function send(options, cb) {
   // send request
   req.end();
 };
+~~~~
+
 The db.getMessage function calls the send function, which calls the Node.js request function from the http module. The request function returns an instance of ClientRequest. This is used to send an HTTP message to the database server. So, in this part of our code, our Web server plays the role of a Web client.
 
 First, test that the browser gets the current message from our server and the server code runs without error.
