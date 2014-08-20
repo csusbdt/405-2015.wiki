@@ -25,6 +25,10 @@ rm -rf .git
 
 Deleting the .git folder of the cloned gems project enables you to add the gems project code to your 405 repository.
 
+You should also create a database for use with the project.
+
+    createdb gems
+
 ## Instructions
 
 Study the gems project code to understand its function. Then, add a game screen with the following elements.
@@ -34,8 +38,8 @@ Study the gems project code to understand its function. Then, add a game screen 
 * a button that when clicked consumes a gem and increases the score by one point
 * a button to exit to the main menu screen
 
-In couchDB, documents have revision string. When you update a document, you need to provide the current revision for the document you are updating. If the revision label you submit does not match the current revision string in the document, then CouchDB will not perform the update. In this case, it returns a result object that contains an attribute named error set to the string 'conflict'. This outcome occurs when two separate activities are trying to update the same document. If both of these activities obtain the version string for a document before either of them does an update, then a race condition is set up. The activity that executes the update first wins and the one that follows loses.
+The supplied code uses a field named _rev_ to store a revision number for each user row. When you update a row, you need to provide the current revision for the row you are updating. If the revision label you submit does not match the current revision string, then our SQL update operation fails to modify any rows.  This outcome occurs when the application tries to update a row based on stale data (or if another activity deleted the row).
 
-The gem application uses a simple strategy to resolve version conflicts that occur within document updates; it replaces any stale information in the user's interface and suggests that the user try again. To see how this works in the starter code for the gems application, open 2 different browsers and log in as user 'a' in both browsers. Buy a gem in one browser window and without refreshing the screen, try to buy a gem in the other browser window. The application updates the balance and gem count that is displayed and then asks the user to try again. As you extend the gems application, you should follow this pattern in each place where you update a document.
+The gem application uses a simple strategy to resolve version conflicts; it replaces any stale information in the user's interface and suggests that the user try again. To see how this works in the starter code for the gems application, open 2 different browsers and log in as user 'a' in both browsers. Buy a gem in one browser window and without refreshing the screen, try to buy a gem in the other browser window. The application updates the balance and gem count that is displayed and then asks the user to try again. As you extend the gems application, you should follow this pattern in each place where you update a document.
 
-The README.md file in the project contains links to videos I made that explain the code.
+The README.md file in the project contains links to videos I made that explain the code.  The videos show a version of the application that is based on CouchDB, which is a document-oriented (no-SQL) database significantly different from PostgreSQL.  Keep this in mind if you watch the videos.
