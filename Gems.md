@@ -13,7 +13,7 @@ The learning objectives for this assignment include the following.
 ## Assignment folder
 
 In this assignment, you will extend
-[a simple working Web application called _gems_](https://github.com/csusbdt/gems).
+[a simple working Web application called gems](https://github.com/csusbdt/gems).
 Start by cloning the gems repository into ~/405 and then deleting the .git folder within gems. Here are the commands to use.
 
 ~~~~
