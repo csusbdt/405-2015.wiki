@@ -96,3 +96,27 @@ Ant is a command line tool. After installing Ant, use the following to check tha
 If the command is not found you should try 2 things. First, close your terminal window and open a new terminal window to make sure your environment is current; then try the command again. Second, modify your system path to include a path to the ant executable. If you do this, make sure you close and reopen a terminal window to make sure the environment is current.
 
 If the command is found, but ant complains about not finding something in a JDK, then create an environmental variable named JAVA_HOME that points to the location of the JDK folder in your system. After setting this environmental variable, close and reopen your terminal window to make sure the environment is current.
+
+## Learn About Ant
+
+The ant command looks for a file with the name build.xml that contains build targets. If a default target is specified in build.xml, then ant will run it. To run a specific target, specify the name of the target as an argument to the ant command. To see how this works, create file build.xml with the following contents.
+
+~~~~
+<project>
+  <target name="clean" description="Delete temp folder.">
+    <delete dir="temp" />
+  </target>
+</project>
+~~~~
+
+This build file contains a single target named clean, which deletes a folder named temp. Use the following command to run the clean target.
+
+    ant clean
+
+If you get a command not found message when you try to run ant, it means that the folder containing the Ant executable is not in your system path. To solve this problem, add this folder to your system path.
+
+Clean is a common target that is found in build files; its purpose is to delete generated files, such as java class files.
+
+To see a list of all targets in a build file, run the following.
+
+    ant -projecthelp
