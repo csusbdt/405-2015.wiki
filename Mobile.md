@@ -65,6 +65,26 @@ If you have an Android device that you can use for testing, then configure your 
 
 Connect your phone to your computer with a USB cable. The cable will have a mini USB plug on one end for the phone and a regular USB plug on the other end for the computer.
 
+## Configure Android Emulator for Testing
+
+If you have a physical Android device that you want to use for testing the application developed in this assignment, then you can skip this section.
+
+To make sure the emulator runs within the memory available on your computer,
+define a virtual device that has low resource requirements, such as supporting a small screen, low RAM, etc.
+Follow [this advice](http://stackoverflow.com/a/12941873/754381) to improve emulator performance.
+
+Verify that you created a virtual device by running the following.
+
+```sh
+android list avd
+```
+
+Run the emulator with the AVD you created.  Suppose that you named the virtual device "andy19"; in this run the following to run the emulator.  WARNING: it may take a long time for the emulator to start up; reduce resource requirements in the AVD definition and follow [this advice](http://stackoverflow.com/a/12941873/754381).
+
+```sh
+emulator -avd andy19
+```
+
 ## Determine Build Target
 
 These instructions assume that you have the most recent version of Android and it is android-19. To check this, run the following command.
