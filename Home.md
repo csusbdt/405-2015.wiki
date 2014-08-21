@@ -19,5 +19,5 @@
 | Jan 10   | [[Read]]       |  60    |       |
 | Jan 10   | [[Gems]]       | 100    |       |
 | Jan 10   | [[Gift]]       | 100    |       |
-| Jan 10   | [[Mobile]]     | 100    |       |
-| Jan 10   | [[Heroku]]     | 100    |       |
+| Jan 10   | [[Mobile]]     |  80    |       |
+| Jan 10   | [[Heroku]]     |  60    |       |
