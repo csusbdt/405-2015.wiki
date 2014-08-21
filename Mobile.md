@@ -81,13 +81,13 @@ Ant depends on the Java development kit (JDK). Before installing ant, run the fo
 
     javac -version
 
-If the above command is not found, then you need to install the JDK. For this assignment and the remainder of the course, it is sufficient to install the JDK Standard Edition (JDK SE). I recommend that you install this version of the JDK.
+If the above command is not found, then you need to install the JDK. For this assignment and the remainder of the course, it is sufficient to install [the JDK Standard Edition (JDK SE)](http://www.google.com/search?q=JDK+SE). I recommend that you install this version of the JDK.
 
 After installing the JDK, use the following command to verify that the Java compiler is runnable from the command line.
 
     javac -version
 
-Go to the Apache Ant website and read a little of the documentation to get more familiar with it. Download and install it.
+Go to [the Apache Ant website](http://ant.apache.org/) and read a little of the documentation to get more familiar with it. Download and install it.
 
 Ant is a command line tool. After installing Ant, use the following to check that you can run it from the command line.
 
