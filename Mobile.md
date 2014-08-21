@@ -53,3 +53,46 @@ Run the Android SDK Manager as follows.
     android sdk
 
 In the SDK manager window, install the Android SDK Tools, Android SDK Platform-tools, Android SDK Build-tools, and the most recent Android target (API 19 at the time of this writing).
+
+## Configure Android Device for Testing
+
+If you don't have an Android device, then you will need to use the emulator that comes with the Android SDK. In this case, skip this section.
+
+If you have an Android device that you can use for testing, then configure your phone to test apps you are developing. Depending on the version of Android that you are using, you will do something like the following.
+
+* Turn on USB debugging. To do this, look under Settings ... Developer Options
+* Allow installation so apps from sources other than the Play Store. To do this, look under Settings ... Security.
+
+Connect your phone to your computer with a USB cable. The cable will have a mini USB plug on one end for the phone and a regular USB plug on the other end for the computer.
+
+## Determine Build Target
+
+These instructions assume that you have the most recent version of Android and it is android-19. To check this, run the following command.
+
+    android list targets
+
+If you see a version of Android later than android-19, then use that in place of android-19 in these instructions.
+
+## Install Apache Ant
+
+Ant is an Apache Foundation project that is widely used for building systems written in Java. The Android SDK uses Ant. For this reason, you need to have ant installed on your system to complete the remainder of this assignment.
+
+Ant depends on the Java development kit (JDK). Before installing ant, run the following command to see if the JDK is installed on your system.
+
+    javac -version
+
+If the above command is not found, then you need to install the JDK. For this assignment and the remainder of the course, it is sufficient to install the JDK Standard Edition (JDK SE). I recommend that you install this version of the JDK.
+
+After installing the JDK, use the following command to verify that the Java compiler is runnable from the command line.
+
+    javac -version
+
+Go to the Apache Ant website and read a little of the documentation to get more familiar with it. Download and install it.
+
+Ant is a command line tool. After installing Ant, use the following to check that you can run it from the command line.
+
+    ant -version
+
+If the command is not found you should try 2 things. First, close your terminal window and open a new terminal window to make sure your environment is current; then try the command again. Second, modify your system path to include a path to the ant executable. If you do this, make sure you close and reopen a terminal window to make sure the environment is current.
+
+If the command is found, but ant complains about not finding something in a JDK, then create an environmental variable named JAVA_HOME that points to the location of the JDK folder in your system. After setting this environmental variable, close and reopen your terminal window to make sure the environment is current.
