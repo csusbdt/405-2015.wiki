@@ -177,7 +177,7 @@ Run the installd target to install the application to your testing device.
 
     ant installd
 
-If you are on Windows and the system can not find the device, then read this comment.
+If you are on Windows and the system can not find the device, then read [this comment](http://stackoverflow.com/a/12827493).
 
 To uninstall the app, run the uninstall target.
 
