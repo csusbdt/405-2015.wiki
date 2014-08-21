@@ -12,7 +12,7 @@ After creating an account, login to the heroku system from your terminal window 
 
 ## Assignment Folder
 
-Create folder ~/405/heroku for this assignment. Copy the client, server and scripts folders from the psql assignment into the new heroku folder.
+Create folder ~/405/heroku for this assignment. Copy the client, server and scripts folders from the gift assignment into the new heroku folder.
 
 Deployment to Heroku is done by pushing a local Git repository to a remote Git repository. This deployment process requires that certain files be present in the root folder of the repository. For this reason, you will need to create some files in the root folder in addition to creating and editing files in the heroku folder.
 
@@ -40,38 +40,40 @@ Create file ~/405/package.json with the following contents.
     "url": "http://github.com/isaacs/npm.git"
   },
   "dependencies": {
-    "pg": "2.11.0"
+    "pg": "3.4.1",
+    "st": "0.5.1"
   },
   "engines": {
-     "node": "0.10.15",
-     "npm": "1.3.5"
+     "node": "0.10.28",
+     "npm": "1.4.9"
   }
 }
 ~~~~
 
 Replace [app name] above with a name that is unique among Heroku apps. The version numbers given above can also be adjusted as needed, but at the time of this writing they work.
 
-Heroku produces a deployable unit called a slug from the files you push. Because you have files that are not needed to produce this slug, you should omit them by adding patterns that match their names to a file named .slugignore. Create file ~/405/.slugignore with the following contents.
+Heroku produces a deployable unit called a slug from the files you push. Because you have files that are not needed to produce this slug, you should omit them by adding patterns that match their names to a file named .slugignore.  The syntax for .slugignore is similar to .gitignore. Create file ~/405/.slugignore the omits files not needed to run your application.  For example, my .slugignore file contains the following lines.
 
 ~~~~
-/ajax
-/assert
-/buf
-/cache
-/cb
-/couch
-/curl
-/events
-/file
-/gems
 /git
 /hello
-/json
-/mobile
-/old
-/read
+/assert
+/proto
 /scope
-/psql
+/callback
+/event
+/buffer
+/file
+/ajax
+/json
+/curl
+/cache
+/static
+/sql
+/read
+/gems
+/gift
+/mobile
 /heroku/scripts
 ~~~~
 
@@ -124,11 +126,11 @@ heroku pg:push gift DATABASE_URL --app [app-name]
 
 This script has three commands that does the following three things.
 
-* Recreate a local test database using sql.sql.
+* Recreate a local test database.
 * Clear the remote database.
 * Copy the local database to the remote database.
 
-Obviously, this script is only used for testing the remote environment and can not be used for a production environment, otherwise you would lose your database.
+Obviously, this script is only used for testing the remote environment and can not be used for a production environment, otherwise you would lose the data in your database.
 
 First test a local deployment. Start by running local.sh to create the local database.
 
@@ -148,7 +150,7 @@ After verifying the app runs in the local environment, test the app in the remot
 
     ~/405/heroku/scripts/remote.sh
 
-Run the following command to deploy the application into the remote environment.
+Run the following commands to deploy the application into the remote environment.
 
 ~~~~
 cd ~/405
