@@ -69,6 +69,12 @@ Connect your phone to your computer with a USB cable. The cable will have a mini
 
 If you have a physical Android device that you want to use for testing the application developed in this assignment, then you can skip this section.
 
+Run the Android Virtual Device Manager as follows.
+
+```sh
+android avd
+```
+
 To make sure the emulator runs within the memory available on your computer,
 define a virtual device that has low resource requirements, such as supporting a small screen, low RAM, etc.
 Follow [this advice](http://stackoverflow.com/a/12941873/754381) to improve emulator performance.
