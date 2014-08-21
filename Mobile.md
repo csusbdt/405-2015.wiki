@@ -120,3 +120,65 @@ Clean is a common target that is found in build files; its purpose is to delete 
 To see a list of all targets in a build file, run the following.
 
     ant -projecthelp
+
+## Generate an Android Project Folder
+
+In ~/405/mobile, run the following command to create an Android project named cse405. In Windows, replace the Unix line continuation character '\' with the Windows line continuation character '^'.
+
+~~~~
+android create project            \
+        --target android-19       \
+        --name cse405             \
+        --path ./android          \
+        --activity MainActivity   \
+        --package cse405.gift
+~~~~
+
+The above command creates a folder named android and populates it with files that comprise a hello world application. Notice that the android folder contains build.xml; this file contains targets that perform various build operations such as compile, install, clean, etc.
+
+## Generate a Public-Private Key Pair
+
+To install an Android application, the installation file (apk file) needs to be signed. Our build script will sign the apk file with the keys that we provide to it. For this purpose, we will generate a key pair and self-signed certifcate. Create file ~/405/mobile/android/gen-keystore.sh with the following contents.
+
+~~~~
+keytool -genkey                    \
+        -alias dev                 \
+        -keyalg RSA                \
+        -keysize 2048              \
+        -dname CN=localhost        \
+        -keypass 123456            \
+        -validity 10000            \
+        -keystore cse405.keystore  \
+        -storepass 123456
+~~~~
+
+If you are on Windows, name the file gen-keystore.bat and substitute the Unix line continuation character '\' with the Windows line continuation character '^'.
+
+In Linux and OS X, make the file executable with the following.
+
+    chmod +x gen-keystore.sh
+
+Run the script and observe that a file named cse405.keystore was created. This file contains your key pair and self-signed certificate.
+
+In the keystore, we set the alias of the generated key pair to dev because we will use this key for testing development builds of the application.
+
+## Test with the Hello World App
+
+If you have a physical Android device that you prepared in the last section, then make sure it is connected to your computer. If you do not have a physical device for testing, then make sure the Android emulator is running.
+
+Run the debug target of the Android build script to generate an apk file.
+
+    cd ~/405/mobile/android
+    ant debug
+
+Observe that file bin/cse405-debug.apk was created. This is the application installer.
+
+Run the installd target to install the application to your testing device.
+
+    ant installd
+
+If you are on Windows and the system can not find the device, then read this comment.
+
+To uninstall the app, run the uninstall target.
+
+    ant uninstall
