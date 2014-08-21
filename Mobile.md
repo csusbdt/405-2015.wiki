@@ -182,3 +182,114 @@ If you are on Windows and the system can not find the device, then read [this co
 To uninstall the app, run the uninstall target.
 
     ant uninstall
+
+## Add Derived Files to .gitignore
+
+Derived files should not be added to your repository. Add the following lines to ~/405/.gitignore to inform git of the files you do not want included in the repository. If this file does not yet exist, then create it.
+
+~~~~
+/mobile/android/gen
+/mobile/android/bin
+/mobile/android/cse405.keystore
+/mobile/android/local.properties
+~~~~
+
+We also include the generated keystore file so that different developers can generate their own keystores. Normally, separate keystores are generated development, staging and production builds of an application.
+
+Also notice that local.properties is not included in the repository. This file contains configuration that is particular to the local computer and therefore should not be shared between development environments. Read the comment inside local.properties.
+
+## Modify the Android Manifest File
+
+Android applications use a file named AndroidManifest.xml to declare properties and requirements of the application to the end user's operating system. Because our application needs to connect to a Web application server, we need to request permission to access the Internet. To do this, add the following XML element to the root element of the AndroidManifest.xml.
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+If you don't understand XML and what a root element is, then you should familiarize yourself with the basic ideas of XML.
+
+Notice references to @string/app_name in the manifest file. These are references to a string resource named app_name, which are defined in a file named strings.xml. In res/values/strings.xml, change the name of the application from MainActivity to CSE 405.
+
+After making these changes, make sure you can still compile and install the application.
+
+    ant debug
+    ant installd
+
+Verify that the application name is now CSE 405.
+
+## Incorporate the Gift Application Client
+
+In this section, we create an instance of WebView in our Android application and have it load our client HTML file.
+
+Replace the contents of res/layout/main.xml with the following.
+
+~~~~
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    >
+<WebView  xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+/>
+</LinearLayout>
+~~~~
+
+Replace the contents of src/cse405/gift/MainActivity.java with the following.
+
+~~~~
+package cse405.gift;
+
+import android.app.Activity;
+import android.os.Bundle;
+import android.webkit.WebView;
+import android.webkit.WebChromeClient;
+import android.webkit.ConsoleMessage;
+import android.webkit.WebSettings;
+import android.view.Window;
+import android.util.Log;
+
+public class MainActivity extends Activity
+{
+    @Override
+    public void onCreate(Bundle savedInstanceState)
+    {
+        Log.i("cse405", "onCreate entered.");
+        super.onCreate(savedInstanceState);
+        requestWindowFeature(Window.FEATURE_NO_TITLE);
+        setContentView(R.layout.main);
+        WebView webView = (WebView) findViewById(R.id.main);
+        webView.setWebChromeClient(new WebChromeClient() {
+            public boolean onConsoleMessage(ConsoleMessage cm) {
+                Log.d("cse405", cm.message()      + 
+                                " -- From line "  +
+                                cm.lineNumber()   + 
+                                " of "            +
+                                cm.sourceId()
+                );
+                return true;
+            }
+        });
+        webView.getSettings().setJavaScriptEnabled(true);
+        WebSettings webSettings = webView.getSettings();
+        webSettings.setJavaScriptEnabled(true);
+        webSettings.setDomStorageEnabled(true);
+        webView.loadUrl("http://192.168.1.6:5000/");
+    }
+}
+~~~~
+
+Change the last line of the code to match the IP address of your computer. To determine your IP under Linux and OS X, use the ifconfig command. To determine your IP under Windows, use the ipconfig command.
+
+With the above code, there are 2 ways to write to the Android log. First, from inside the Java source code, make calls to the static functions of the Log class. Second, from inside the client Javascript, make calls to console.log. To test this, run the following 2 commands before running the application on your test device. The first command clears the log file. The second command starts a process that displays lines written to the log file, filtered to include only those lines associated with the tag cse405. See [Reading and Writing Logs](http://developer.android.com/tools/debugging/debugging-log.html) for more information.
+
+    adb logcat -c
+    adb logcat -s cse405
+
+Compile and install revisions to the system.
+
+    ant debug
+    ant installd
+
+Add a call to console.log from within your client Javascript to verify that output gets directed to the Android log. Then start (or restart) your Web application server. When you launch the application on your testing device, look at the logging output.
