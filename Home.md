@@ -14,7 +14,7 @@
 | Jan 10   | [[JSON]]       | 80     |       |
 | Jan 10   | [[Curl]]       | 20     |       |
 | Jan 10   | [[Caching]]    | 80     |       |
-| Jan 10   | [[Static]]     | 100    |       |
+| Jan 10   | [[Static]]     |  80    |       |
 | Jan 10   | [[SQL]]        | 100    |       |
 | Jan 10   | [[Read]]       |  60    |       |
 | Jan 10   | [[Gems]]       | 100    |       |
