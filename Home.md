@@ -1,5 +1,3 @@
-I will derive the following from [last year](http://csusbdt.github.io/405-2014/schedule.html)
-
 | Deadline |    Activity    | Points | Notes |
 |----------|----------------|--------|-------|
 | Jan 10   | [[Git]]        | 20     |       |
@@ -23,4 +21,3 @@ I will derive the following from [last year](http://csusbdt.github.io/405-2014/s
 | Jan 10   | [[Gift]]       | 100    |       |
 | Jan 10   | [[Mobile]]     | 100    |       |
 | Jan 10   | [[Heroku]]     | 100    |       |
-| Jan 10   |            | 100    |       |
