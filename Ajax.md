@@ -22,3 +22,10 @@ Read up to and including step 3 of [Ajax - Getting Started](https://developer.mo
 In the server code, return the string hello ajax for requests for /message. Do this in a module named message.js. The message module should resemble the root module provided in the buffers assignment because we simply need to return a string of content-type text/plain; charset=UTF-8.
 
 No init function is needed for the message module.
+
+## Extra Reading
+
+An important topic not dealt with by the sample code in this course is
+_cross-origin resource sharing (CORS)_.  A good explanation of this
+is on the Mozilla Developer Network website at
+[HTTP access control (CORS)](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS).
