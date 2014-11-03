@@ -22,6 +22,7 @@ When you are finished with this assignment, this folder should contain the follo
 
 <p>
 In README.md add a statement that describes the status of your work on this assignment.
+For example, you can write "I completed the assignment" or "
 </p>
 
 <h2>Install Node.js</h2>
@@ -50,8 +51,7 @@ Read <a href="http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol">Wikipedi
 > Having a thorough knowledge of HTTP is essential for most software developers and system administrators.
 
 <p>
-Read <a href="http://nodejs.org/api/documentation.html">About this Documentation</a>
-from the Node documentation.
+Become familiar with the <a href="http://nodejs.org/documentation/">Nodejs documentation</a>.
 </p>
 
 <h2>Create and test your first server</h2>
