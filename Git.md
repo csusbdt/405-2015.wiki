@@ -33,9 +33,9 @@ TryGit tutorial</a>.
 
 After completing the TryGit tutorial, familiarize yourself with
 <a href="http://git-scm.com/doc">the documentation for Git</a>
-and <a href="http://git-scm.com/book">the Git book</a>.
+and <a href="http://git-scm.com/book/en/v2">the Git book</a>.
 If you want to thoroughly understand Git, you should carefully read 
-<a href="http://git-scm.com/book/en/Git-Internals">Chapter 9 on Git Internals</a>.
+<a href="http://git-scm.com/book/en/v2/Git-Internals-Plumbing-and-Porcelain">Chapter 10 on Git Internals</a>.
 </p>
 
 ## Instructions (step 2)
@@ -63,12 +63,12 @@ However, do not use <code>git init</code> to create the <em>~/405</em> folder.
 Instead, rely on the <code>git clone</code> command to create this folder for you.
 In our case, git clone is a simpler alternative to the git init command.
 
-> Tilda <em>~</em> represents a home directory on Unix-like
-operating systems such as Linux and OS X.
+> Tilda <em>~</em> represents a home directory in unix shell programs such as Bash 
+(on Linux and OS X) and Git Bash (on Windows).
 
 In <em>~/405</em> you will see a file named README.md, 
 which contains some instructions
-to help you configure git on your system.
+to help you configure Git on your system.
 Read and follow these instructions.
 
 The file's extension <em>.md</em> stands for <em>markdown</em>,
@@ -80,10 +80,7 @@ because each assignment folder that you create should contain a README.md file.
 
 For this assignment, create a folder named <em>git</em> within <em>~/405</em>.
 
-In <em>~/405/git</em> create a file README.md that describes the documentation you read
-and the experiments that you performed while completing this assignment.
-
-Also in <em>~/405/git/README.md</em> add a link to your Code School report card,
+In <em>~/405/git</em> create a file README.md that contains a link to your Code School report card,
 which shows that you have completed the Try Git tutorial.
 The report card is private by default;
 you need to change this to public so that we can verify that you completed the tutorial.
@@ -94,7 +91,7 @@ Use the following commands to push changes to your README.md file to your remote
 ~~~~
 cd ~/405
 git add git/README.md
-git commit -m "completed git assignment"
+git commit -m "git assignment"
 git push
 ~~~~
 
