@@ -48,7 +48,7 @@ I will use the following rubric to compute your grade on this assignment.
 
 | Criterion                   | Expected Outcome                      | Percent |
 |-----------------------------|---------------------------------------|:-------:|
-| Cleanliness                 | The student removed unnecessary code. | 10% |
+| Cleanliness                 | The student removed unnecessary code. | 20% |
 | Logical indentation         | The student fixed the indent that doesn't show a line's inclusion within a parent statement. | 10% |
 | Consistent indentation      | The student removed an unnecessary indent. | 10% |
 | Logical spacing             | The student adjusted spacing between operators and operands to better convey the order of operations. | 10% |
@@ -63,6 +63,7 @@ My rubric template:
 ~~~~
 Cleanliness: 
 Logical indentation: 
+Consistent indentation: 
 Logical spacing:
 Consistent spacing:
 Expressive and clear naming:
