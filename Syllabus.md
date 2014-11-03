@@ -15,7 +15,7 @@
 
 ## Course Format
 
-This course is 100% Web-­based with an optional weekly meeting on campus. There are no exams. All reading material is freely available on the Web. Your grade is based on the timely completion of a sequence of assignments, which is maintained on [the course website](http://github.com/csusbdt/405-2015).
+This course is 100% Web-­based with an optional weekly meeting on campus. There are no exams. All reading material is freely available on the Web. Your grade is based on the timely completion of a sequence of assignments, which is maintained on [the course website](http://github.com/csusbdt/405-2015/wiki).
 
 In addition to the optional weekly meetings, you can communicate with the class as a whole by posting to the CSUSB CSE 405 Winter 2015 Google Group.
 
