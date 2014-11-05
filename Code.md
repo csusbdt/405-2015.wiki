@@ -43,6 +43,8 @@ while (numberOfPrimesDeleted<100) {
 
 The code given above does not satisfy the readability criteria stated in the course syllabus. For this assignment, you should modify numbers.js to resolve these issues. When you are done, the resulting code should satisfy all of the given readability criteria.
 
+__Go back to the syllabus and study the readability criteria carefully.__
+
 There are more efficient algorithms to accomplish prime number detection than the algorithm used in the code. However, this is not a readability issue, so improving the prime detection algorithm is not required for this assignment. However, you can do this if you want to, just make sure the resulting code satisfies the readability criteria.
 
 ### Grading Rubric
