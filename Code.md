@@ -6,11 +6,14 @@ The purpose of this assignment is to practice applying the source code readabili
 
 Create a directory named __code__ in your repository to hold the work for this assignment. When you complete this assignment, the contents of this folder will be the following.
 
-    test.js
+    numbers.js
+    colors.html
 
 ## Instructions
 
-The following code is a Nodejs program that prints the first 100 prime numbers. Place this code in a file named test.js and verify that it runs as expected.  You can run the program by entering ```node test.js``` on the command line.
+### numbers.js
+
+The following code is a Nodejs program that prints the first 100 prime numbers. Place this code in a file named numbers.js and verify that it runs as expected.  You can run the program by entering ```node numbers.js``` on the command line.
 
 ~~~~
 // This program prints the first 100 priime numbers.
@@ -38,13 +41,13 @@ while (numberOfPrimesDeleted<100) {
 }
 ~~~~
 
-The code given above does not satisfy the readability criteria stated in the course syllabus. For this assignment, you should modify tests.js to resolve these issues. When you are done, the resulting code should satisfy all of the given readability criteria.
+The code given above does not satisfy the readability criteria stated in the course syllabus. For this assignment, you should modify numbers.js to resolve these issues. When you are done, the resulting code should satisfy all of the given readability criteria.
 
 There are more efficient algorithms to accomplish prime number detection than the algorithm used in the code. However, this is not a readability issue, so improving the prime detection algorithm is not required for this assignment. However, you can do this if you want to, just make sure the resulting code satisfies the readability criteria.
 
-## Grading Rubric
+### Grading Rubric
 
-I will use the following rubric to compute your grade on this assignment.
+I will use the following rubric to compute your grade on numbers.js.
 
 | Criterion                   | Expected Outcome                      | Percent |
 |-----------------------------|---------------------------------------|:-------:|
@@ -73,23 +76,40 @@ Spelling:
 TOTAL:
 ~~~~
 
-## Readability Criteria for Source Code
+### colors.js
 
-For your convenience, the readability criteria in the course syllabus are repeated in the following table.
+Create a file named colors.js that outputs an HTML document 
+that lists 10 random colors.  The generated document should look like
+the following except the hexadecimal color values should be random.
+Each time you run the program, it should generate 10 different colors values.
 
-| Criterion | Description |
-|-----------|-------------|
-| Cleanliness | Have unnecessary variables and logic been removed from the code? |
-| Logical indentation | Does indentation show logical structure? |
-| Consistent indentation | Does indentation follow a consistent policy? |
-| Portable indentation | If tabs are used for indentation, are they used everywhere instead of spaces? |
-| Logical spacing | Does spacing show logical structure? |
-| Consistent spacing | Does spacing follow a consistent policy? |
-| Expressive and clear naming | Do variables, functions and classes have names that clearly express their purpose in the program? |
-| Clear responsibilities | Are responsibilities of functions and classes clear and consistent with their names? Is the code structured to avoid reliance on side effects produced by functions? |
-| Necessary comments | Are comments included when needed? |
-| Unnecessary comments | Are superfluous comments omitted? |
-| Spelling | Are user-defined identifiers free of spelling errors? Are comments and other documentation free of spelling and grammatical errors? |
-| Nonredundant | When 2 or more places inside a program need to perform the same activity, is that activity defined as a function and called as such from where it is needed? |
-| Robust to changes | Does the code avoid breakage problems when modified. For example, the following code is not robust to changes. <br><code>var s = 'hello';</code><br><code>print 'The length of the string is ' + 5;</code><br>This should be rewritten as follows.<br><code>var s = 'hello';</code><br><code>print "The length of the string is " + s.length;</code> |
-| Organization | Is source code well organized into files and folders? |
+~~~
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Ten Random Colors</title>
+  </head>
+  <body>
+    <ul>
+      <li style="color: #ae3d04">ae3d04</li>
+      <li style="color: #ce8cfc">ce8cfc</li>
+      <li style="color: #510f40">510f40</li>
+      <li style="color: #a256c6">a256c6</li>
+      <li style="color: #d85fd1">d85fd1</li>
+      <li style="color: #507e02">507e02</li>
+      <li style="color: #fc8569">fc8569</li>
+      <li style="color: #440b31">440b31</li>
+      <li style="color: #393bfa">393bfa</li>
+      <li style="color: #a95265">a95265</li>
+    </ul>
+  </body>
+</html>
+~~~
+
+Each time you run the program it should generate a different
+set of color values.
+
+Send the output to the console by calling console.log.
+
+Your program must run correctly to get any credit for this part of the assignment.
+If it does run correctly, then I will use the grading rubric from numbers.js to score colors.js.
