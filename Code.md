@@ -12,6 +12,10 @@ Create a directory named __code__ in your repository to hold the work for this a
 
 The following code is a program that prints the first 100 prime numbers. Place this code in a file named test.js and verify that it runs as expected.
 
+You run the program with the following command.
+
+    node test.js
+
 ~~~~
 // This program prints the first 100 priime numbers.
 
