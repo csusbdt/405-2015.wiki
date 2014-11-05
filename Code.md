@@ -79,9 +79,9 @@ TOTAL:
 ### colors.js
 
 Create a file named colors.js that outputs an HTML document 
-that lists 10 random colors.  The generated document should look like
+that lists 100 random colors.  The generated document should look like
 the following except the hexadecimal color values should be random.
-Each time you run the program, it should generate 10 different colors values.
+Each time you run the program, it should generate 100 different colors values.
 
 ~~~
 <html>
@@ -96,11 +96,9 @@ Each time you run the program, it should generate 10 different colors values.
       <li style="color: #510f40">510f40</li>
       <li style="color: #a256c6">a256c6</li>
       <li style="color: #d85fd1">d85fd1</li>
-      <li style="color: #507e02">507e02</li>
-      <li style="color: #fc8569">fc8569</li>
-      <li style="color: #440b31">440b31</li>
-      <li style="color: #393bfa">393bfa</li>
-      <li style="color: #a95265">a95265</li>
+
+      ... 100 list items in total
+
     </ul>
   </body>
 </html>
@@ -109,7 +107,12 @@ Each time you run the program, it should generate 10 different colors values.
 Each time you run the program it should generate a different
 set of color values.
 
-Send the output to the console by calling console.log.
+Send the output to the console by calling console.log.  You can view the HTML
+document that you generate by redirecting standard output to a file as follows.
+
+    node colors.js > colors.html
+
+Then, open colors.html in a browser.
 
 Your program must run correctly to get any credit for this part of the assignment.
 If it does run correctly, then I will use the grading rubric from numbers.js to score colors.js.
