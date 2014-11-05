@@ -42,6 +42,8 @@ Create folder <code>~/405/equal</code> to hold the results of your work on this 
 
 ## Instructions
 
+### Testing equality
+
 Javascript has 2 equality operators: == and ===. The operator == tries to coerce its operands to the same type and then checks equality. The operator === does not try coercion. For example, the number 0 can be coerced into boolean false. As a result, the following expression evaluates to true.
 
     0 == false  // true
@@ -105,6 +107,15 @@ assert(1 !== true);
 // ...
 // ...
 ~~~~
+
+Include the following statement as the last line of code in equality.js.
+
+    console.log("All tests passed.");
+
+Your program should therefore display "All tests passed" when it runs.
+If it reports an assertion failure, then you need to go back and fix the problem.
+
+### Testing exceptions
 
 The Node.js assert module has another useful assertion function named _throws_, which complains if an assertion is not thrown. The following program runs without any failure messages.
 
