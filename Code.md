@@ -51,19 +51,19 @@ There are more efficient algorithms to accomplish prime number detection than th
 
 I will use the following rubric to compute your grade on numbers.js.
 
-| Criterion                   | Expected Outcome                      | Percent |
+| Criterion                   | Expected Outcome                      | Points |
 |-----------------------------|---------------------------------------|:-------:|
-| Cleanliness                 | The student removed unnecessary code. | 20% |
-| Logical indentation         | The student fixed the indent that doesn't show a line's inclusion within a parent statement. | 10% |
-| Consistent indentation      | The student removed an unnecessary indent. | 10% |
-| Logical spacing             | The student adjusted spacing between operators and operands to better convey the order of operations. | 10% |
-| Consistent spacing          | The student achieved consistent spacing between operators and operands. | 10% |
-| Expressive and clear naming | The student fixed the misnamed identifier. | 10% |
-| Clear responsibilities      | The student restructured the code to increase consistency between the name of a function and the function's responsibilities. | 10% |
-| Unnecessary comments        | The student removed unnecessary comments. | 10% |
-| Spelling                    | The student fixed the spelling error. | 10% |
+| Cleanliness                 | The student removed unnecessary code. | 5 |
+| Logical indentation         | The student fixed the indent that doesn't show a line's inclusion within a parent statement. | 5 |
+| Consistent indentation      | The student removed an unnecessary indent. | 5 |
+| Logical spacing             | The student adjusted spacing between operators and operands to better convey the order of operations. | 5 |
+| Consistent spacing          | The student achieved consistent spacing between operators and operands. | 5 |
+| Expressive and clear naming | The student fixed the misnamed identifier. | 5 |
+| Clear responsibilities      | The student restructured the code to increase consistency between the name of a function and the function's responsibilities. | 5 |
+| Unnecessary comments        | The student removed unnecessary comments. | 5 |
+| Spelling                    | The student fixed the spelling error. | 5 |
 
-My rubric template:
+My rubric template for numbers.js:
 
 ~~~~
 Cleanliness: 
@@ -117,4 +117,27 @@ document that you generate by redirecting standard output to a file as follows.
 Then, open colors.html in a browser.
 
 Your program must run correctly to get any credit for this part of the assignment.
-If it does run correctly, then I will use the grading rubric from numbers.js to score colors.js.
+If it does run correctly, then I will use the following grading rubric.
+Each criteria is worth 5 points.
+For the organization criteria, using a single file colors.js is good enough.
+
+My rubric template for colors.js:
+
+~~~~
+Cleanliness: 
+Logical indentation: 
+Consistent indentation: 
+Portable indentation: 
+Logical spacing:
+Consistent spacing:
+Expressive and clear naming:
+Clear responsibilities:
+Necessary comments:
+Unnecessary comments:
+Spelling:
+Non-redundant:
+Robust to changes:
+Organization:
+TOTAL:
+~~~~
+
