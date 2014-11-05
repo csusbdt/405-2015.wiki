@@ -56,7 +56,7 @@ Writing a program to produce required behavior is not good enough for a full sco
 | Cleanliness | Have unnecessary variables and logic been removed from the code? |
 | Logical indentation | Does indentation show logical structure? |
 | Consistent indentation | Does indentation follow a consistent policy? |
-| Portable indentation | If tabs are used for indentation, are they used everywhere instead of spaces? * |
+| Portable indentation | If tabs are used for indentation, are they used everywhere instead of spaces? <br><br> Keep in mind that tabs display differently in different viewing and editing tools.  This is a problem if you mix spaces with tabs to achieve indentation.  If you use tabs, then make sure that you do not use spaces anywhere in your code to achieve indentation. |
 | Logical spacing | Does spacing show logical structure? |
 | Consistent spacing | Does spacing follow a consistent policy? |
 | Expressive and clear naming | Do variables, functions and classes have names that clearly express their purpose in the program? |
