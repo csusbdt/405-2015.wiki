@@ -3,7 +3,7 @@
   <dt>School</dt>          <dd>CSUSB</dd>
   <dt>Quarter</dt>         <dd>Winter 2015</dd>
   <dt>Prerequisites</dt>   <dd>CSE 322 or or knowledge of Web programming</dd>
-  <dt>Class meetings</dt>  <dd>? <em>attendance is optional</em></dd>
+  <dt>Class meetings</dt>  <dd>There is an optional on-campus lab<br>Mon 4:00 - 5:50 JB 359 (Lab 1) <br>Wed 4:00 - 5:50 JB 359 (Lab 2) </dd>
   <dt>Textbook</dt>        <dd>Various readings available for free on the Web</dd>
   <dt>Instructor</dt>      <dd>Dr. David Turner</dd>
   <dt>Email</dt>           <dd>dturner@csusb.edu</dd>
