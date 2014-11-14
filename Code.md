@@ -54,7 +54,7 @@ I will use the following rubric to compute your grade on numbers.js.
 | Criterion                   | Expected Outcome                      | Points |
 |-----------------------------|---------------------------------------|:-------:|
 | Cleanliness                 | The student removed unnecessary code. | 5 |
-| Consistency                 | The student maintained a consistent style. | 5 |
+| Consistent brackets         | The student maintained a consistent bracketing style. | 5 |
 | Logical indentation         | The student fixed the indent that doesn't show a line's inclusion within a parent statement. | 5 |
 | Consistent indentation      | The student removed an unnecessary indent. | 5 |
 | Logical spacing             | The student adjusted spacing between operators and operands to better convey the order of operations. | 5 |
@@ -68,7 +68,7 @@ My rubric template for numbers.js:
 
 ~~~~
 Cleanliness: 
-Consistency: 
+Consistent brackets: 
 Logical indentation: 
 Consistent indentation: 
 Logical spacing:
@@ -127,6 +127,7 @@ My rubric template for colors.js:
 
 ~~~~
 Cleanliness: 
+Consistent brackets:
 Logical indentation: 
 Consistent indentation: 
 Portable indentation: 
