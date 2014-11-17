@@ -41,7 +41,7 @@ while (numberOfPrimesDeleted<100) {
 }
 ~~~~
 
-The code given above does not satisfy the readability criteria stated in the course syllabus. For this assignment, you should modify numbers.js to resolve these issues. When you are done, the resulting code should satisfy all of the given readability criteria.
+The code given above does not satisfy the readability criteria stated in the course syllabus. For this assignment, you should modify numbers.js to resolve these issues. When you are done, the resulting code should produce the same output as the original version and satisfy all of the given readability criteria.
 
 __Go back to the syllabus and study the readability criteria carefully.__
 
@@ -144,5 +144,5 @@ Organization:
 TOTAL:
 ~~~~
 
-No points will be awarded for submitted programs that do not run correctly,
+No points will be awarded for submitted programs that do not produce the specified output,
 so make sure that your 2 programs run correctly in addition to passing the readability criteria.
