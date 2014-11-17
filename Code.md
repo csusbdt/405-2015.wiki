@@ -144,3 +144,5 @@ Organization:
 TOTAL:
 ~~~~
 
+No points will be awarded for submitted programs that do not run correctly,
+so make sure that your 2 programs run correctly in addition to passing the readability criteria.
