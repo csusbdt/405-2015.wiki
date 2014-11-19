@@ -7,7 +7,7 @@ The purpose of this assignment is to practice applying the source code readabili
 Create a directory named __code__ in your repository to hold the work for this assignment. When you complete this assignment, the contents of this folder will be the following.
 
     numbers.js
-    colors.html
+    colors.js
 
 ## Instructions
 
