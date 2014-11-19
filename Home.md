@@ -21,3 +21,7 @@
 | Mar 18   | [[Gift]]       | 100    |       |
 | Mar 23   | [[Mobile]]     |  80    |       |
 | Mar 28   | [[Heroku]]     |  60    |       |
+
+## Node.js Notes
+
+* See [description of Nagle Algorithm, starting at 17:00](http://youtu.be/jsiqvXi3qSA?t=17m1s).
