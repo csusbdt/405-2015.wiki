@@ -116,7 +116,7 @@ Add a "Play Game" button to the menu screen. When the user clicks the play game 
 
 Include an "Exit" button in the gameplay screen. When the user clicks the exit button, transition directly to the menu screen without passing through the loading screen.
 
-## Add an Onload Method
+## Add an Hide Method
 
 The example Screen constructor has two methods that instances inherit: getDiv and show. Add a third method named hide that when called sets the display attribute of the screen div to none.
 
