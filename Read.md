@@ -26,11 +26,12 @@ The above command stores the module inside the folder ~/405/node_modules that al
 
 In this step we create a partially implemented module named db that provides a layer of abstraction between the request handlers and the database. The db module exports a single function named getMessage. We also modify message.js, the module that handles requests for the message. Actual interaction with the database will be done in a later step.
 
-Create ~/405/read/db.js with the following contents.  The purpose of the `id` is to identify a given string in a table of string values.
+Create ~/405/read/db.js with the following contents.  The purpose of the `id` is to identify a given string in a table of string values.  Note that we return `null` when the id is not found in the database table; this is a common convention.
 
 ~~~~
 exports.getString = function(id, cb) {
-  cb(null, Math.random() + '');
+  if (id === 'message') cb(null, Math.random() + '');
+  else cb(null, null);  // Return null when id is not a key in the string table.
 };
 ~~~~
 
@@ -43,7 +44,8 @@ There is one issue with the stub code for the getMessage function: it invokes th
 ~~~~
 exports.getString = function(id, cb) {
   setTimeout(function() {
-    cb(null, Math.random() + '');
+    if (id === 'message') cb(null, Math.random() + '');
+    else cb(null, null);
   }, 4);
 };
 ~~~~
@@ -58,7 +60,8 @@ var error = false;
 exports.getString = function(id, cb) {
   setTimeout(function() {
     if (error) cb(new Error('database server error'));
-    else cb(null, Math.random() + '');
+    else if (id === 'message') cb(null, Math.random() + '');
+    else cb(null, null);
     error = !error;
   }, 4);
 };
