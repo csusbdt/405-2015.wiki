@@ -19,7 +19,7 @@ You should start the assignment by making a copy of all the files from the file 
 
 Read up to and including step 3 of [Ajax - Getting Started](https://developer.mozilla.org/en-US/docs/AJAX/Getting_Started). Test the example code presented in step 3. Do this by adding the code to app.html. However, instead of requesting test.html as in the example code, request a resource that is retrievable through the path /message.
 
-In the server code, return the string hello ajax for requests for /message. Do this in a module named message.js. The message module should resemble the root module provided in the buffers assignment because we simply need to return a string of content-type text/plain; charset=UTF-8.
+In the server code, return the string "hello ajax" for requests for /message. Do this in a module named message.js. The message module should resemble the root module provided in the buffers assignment because we simply need to return a string of content-type text/plain; charset=UTF-8.
 
 No init function is needed for the message module.
 
