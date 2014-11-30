@@ -37,7 +37,7 @@ __global-scope-1.html__
 ~~~~
 
 <br>
-Contrast this with the following Node.js script. Put the following in a file named global-scope-1.js and run it with command node global-scope-1.js.
+Contrast this with the following Node.js script. Put the following in a file named global-scope-1.js and run it with command `node global-scope-1.js`.
 
 __global-scope-1.js__
 
@@ -130,9 +130,9 @@ Modify process.js to display x, y, and z. Execute your run script to test.
 
 ## Module scope
 
-Rather than going into global scope, top-level declarations in Node.js go into module scope, which is a scope added to the language by Node.js. It works similarly to RequireJS and other Javascript libraries that try to provide a module scope that sits between function scope and global scope. Read the Modules section of the Node.js documentation to get a better idea of how Node.js modules work.
+Rather than going into global scope, top-level declarations in Node.js go into module scope, which is a scope added to the language by Node.js. It works similarly to RequireJS and other Javascript libraries that try to provide a module scope that sits between function scope and global scope. Read the [Modules section of the Node.js documentation](http://nodejs.org/api/modules.html) to get a better idea of how Node.js modules work.
 
-References to module instances are obtained by a call to the globally scoped function require. Objects in one module can be made accessible to other modules by adding the references to the module's exports property. To see how this works, create files mod1.js and main1.js with the following contents, and then run main1.js.
+References to module instances are obtained by a call to the globally scoped function `require`. Objects in one module can be made accessible to other modules by adding the references to the module's exports property. To see how this works, create files mod1.js and main1.js with the following contents, and then run main1.js.
 
 __mod1.js__
 
@@ -147,7 +147,7 @@ console.log(mod1.y === undefined);
 ~~~~
 
 <br>
-Be careful with the above example. The line exports.x = x; adds an attribute named x to the object exports and copies the value 3 into it. The following example shows how this pattern can lead to unexpected results.
+Be careful with the above example. The line `exports.x = x;` adds an attribute named x to the object exports and copies the value 3 into it. The following example shows how this pattern can lead to unexpected results.
 
 __mod2.js__
 
@@ -196,7 +196,7 @@ Although more intuitive, the code is still not well designed for any purpose I c
 
 ## Function scope
 
-Unlike most popular languages, Javascript does not have block scope, which is scoping determined by braces. Instead, it uses function scope and hoisting. Read this article about scoping and hoisting and then try to understand what is going on in the following.
+Unlike most popular languages, Javascript does not have block scope, which is scoping determined by braces. Instead, it uses function scope and hoisting. Read this [article about scoping and hoisting](http://www.adequatelygood.com/JavaScript-Scoping-and-Hoisting.html) and then try to understand what is going on in the following.
 
 __function-scope.js__
 
@@ -259,7 +259,7 @@ console.log(getX() === 3);
 ~~~~
 <br>
 
-In both of the above examples x is hidden from all code except the function getX. The following shows how multiple functions would have access to x.
+In both of the above examples x is hidden from all code except the function getX. The following shows how multiple functions could have access to x.
 
 __closure-scope-3.js__
 
