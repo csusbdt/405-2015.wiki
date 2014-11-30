@@ -26,7 +26,7 @@ The above command stores the module inside the folder ~/405/node_modules that al
 
 In this step we create a partially implemented module named db that provides a layer of abstraction between the request handlers and the database. The db module exports a single function named getMessage. We also modify message.js, the module that handles requests for the message. Actual interaction with the database will be done in a later step.
 
-Create ~/405/read/db.js with the following contents.
+Create ~/405/read/db.js with the following contents.  The purpose of the `id` is to identify a given string in a table of string values.
 
 ~~~~
 exports.getString = function(id, cb) {
@@ -70,7 +70,7 @@ With our database code stubbed out, we can now make changes to the message reque
 var db = require('./db');
 
 exports.handle = function(req, res) {
-  db.getString(function(err, message) {
+  db.getString('message', function(err, message) {
     if (err) {
       console.log(err.message);
       res.writeHead(500, 'server error');
