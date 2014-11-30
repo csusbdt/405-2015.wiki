@@ -35,7 +35,7 @@ The following program will terminate with no message.
 
 ## Assignment folder
 
-Create folder <code>~/405/equal</code> to hold the results of your work on this assignment. When you are finished with this assignment, this folder should contain the following files.
+Create folder <code>~/405/assert</code> to hold the results of your work on this assignment. When you are finished with this assignment, this folder should contain the following files.
 
     equality.js
     exception.js
