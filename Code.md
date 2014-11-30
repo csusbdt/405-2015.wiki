@@ -109,7 +109,8 @@ Each time you run the program, it should generate 100 different colors values.
 ~~~
 
 Each time you run the program it should generate a different
-set of color values.
+set of color values.  The color values should be generated as 
+6 equally likely hexadecimal digits.
 
 Send the output to the console by calling console.log.  You can view the HTML
 document that you generate by redirecting standard output to a file as follows.
@@ -144,5 +145,6 @@ Organization:
 TOTAL:
 ~~~~
 
-No points will be awarded for submitted programs that do not produce the specified output, so make sure that your 2 programs run as specified in addition to passing the readability criteria.
+No points will be awarded for submitted programs that do not produce the specified output, so make sure that your 2 programs run as specified in addition to passing the readability criteria. Also, your code should not have any rarely occurring logic errors.
+
 
