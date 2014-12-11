@@ -89,7 +89,7 @@ Your score will be computed by dividing the total of all points earned by the to
 | 60 - 62  |   D-  |
 |  0 - 59  |   F   |
 
-## Students with disabilities
+## Students with Disabilities
 
 If you are in need of an accommodation for a disability in order to participate in this class, please let me know as soon as possible, and also contact Services to Students with Disabilities at UH-183, (909)537-5238. You are advised to establish a buddy system and alternate in the class if you require assistance in the event of an emergency. Individuals with disabilities should prepare for an emergency ahead of time by instructing a classmate and the instructor.
 
