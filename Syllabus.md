@@ -10,14 +10,14 @@
   <dt>Office hours</dt>    <dd>TBA, JB 340</dd>
   <dt>Course website</dt>  <dd><a href="http://github.com/csusbdt/405-2015/wiki">http://github.com/csusbdt/405-2015/wiki</a><dd>
   <dt>Grade Sheet</dt>     <dd><a href="https://docs.google.com/spreadsheet/pub?key=0Aq3la2PXzB0YdGRYUzE5WGJHejlGeThsVDNkM0xKMWc&single=true&gid=1&output=html">grade sheet</a></dd>
-  <dt>Google group</dt>    <dd><a href="http://groups.google.com/d/forum/405-2015">405-2015</a></dd>
+  <!--dt>Google group</dt>    <dd><a href="http://groups.google.com/d/forum/405-2015">405-2015</a></dd-->
 </dl>
 
 ## Course Format
 
 This course is 100% Web-­based with an optional weekly meeting on campus. There are no exams. All reading material is freely available on the Web. Your grade is based on the timely completion of a sequence of assignments, which is maintained on [the course website](http://github.com/csusbdt/405-2015/wiki).
 
-In addition to the optional weekly meetings, you can communicate with the class as a whole by posting to the CSUSB CSE 405 Winter 2015 Google Group.
+<!--In addition to the optional weekly meetings, you can communicate with the class as a whole by posting to the CSUSB CSE 405 Winter 2015 Google Group.-->
 
 You will maintain your work in a remote Git repository that I will set up for you. Only you and I will have access to your repository. I will evaluate your work by looking at your source code in addition to accessing your deployed application code from a browser.
 
