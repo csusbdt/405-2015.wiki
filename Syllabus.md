@@ -48,6 +48,13 @@ Programs that are incorrect or do not solve the stated problem will lose some or
 
 Work that is submitted late will lose some or all points.
 
+Source code that is copied from outside sources without mention of its source will be considered plagiarism.
+Source code taken from outside sources needs to be commented to show from where the code was obtained.
+Not all source code taken from outside sources -- even when described as such -- will be accepted
+as fulfilling the requirements of an assignment because it may defeat the purpose of the assignment,
+which is to develop programming skills.  If in doubt, check with the instructor
+whether using an particular outside piece of code is acceptable for the assignment. 
+
 Writing a program to produce required behavior is not good enough for a full score in this class; you must also write code that is readable by humans.  Program readability is important because real ­world programs are read over and over again in the process of fixing bugs and adding new functionality.  Program readability will be evaluated according to the following set of criteria.
 
 
