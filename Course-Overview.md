@@ -36,26 +36,16 @@ I chose Node.js for the following reasons:
 * Students can focus on learning one language: Javascript.
 * Node.js is becoming more widely used.
 
-Node.js programs are very efficient compared to other approaches such as 
-  PHP, .NET, Java, Ruby, Python, etc.
-* Learning Javascript will increase student employability because it is a language widely used throughout the tech industry.
+I believe there are two major factors behind the growth of Node.js in the industry.
+First, client-side developers are already familiar with Javascript, 
+so it gives them a natural route to working on the server-side as well.
+Second, Node.js programs are very efficient compared to other approaches 
+such as PHP, .NET, Java, Ruby, Python, etc.
+This is due to the use of Google's highly optimized V8 Javascript engine.
 
-Here are two recent business articles that discuss HTML5 games.
-
-* [Article on marketing HTML5 games](http://www.photonstorm.com/game-development/business/insert-coin-to-continue-the-html5-game-sponsorship-market)
-* [Buy and sell HTML5 game licenses](http://www.marketjs.com/)
-
-It is possible to wrap an HTML5 game into a desktop application.
-One approach is to use the open source project [node-webkit](https://github.com/rogerwang/node-webkit).
-But we will not cover this in this course.
-
-This course covers the use of the [Phaser](https://github.com/photonstorm/phaser) library.
-I chose Phaser for the following reasons.
-
-* The developers of Phaser are focused on mobile browser support as their priority target platform.
-* Phaser is being actively developed.
-* The documentation and example code are good.
-* It's under the MIT open source license.
+Another benefit of Node.js is that provides an event-based API that is 
+accessed from a single thread.
+This simplifies that the design of applications with potential concurrency issues.
 
 ## How to submit work
 
