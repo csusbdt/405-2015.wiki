@@ -1,5 +1,9 @@
-| Deadline |    Activity    | Points | Notes |
-|----------|----------------|--------|-------|
+| Deadline |         Activity        | Points | Notes |
+|----------|-------------------------|--------|-------|
+| Jan 11   | [[Course Overview]]     | 20     |       |
+| Jan 12   | [[Git Setup]]           | 20     |       |
+| Jan 13   | [[Git Tutorial]]        | 20     |       |
+| Jan 14   | [[Clone Remote Repo]]   | 20     |       |
 | Jan 14   | [[Git]]        | 20     |       |
 | Jan 16   | [[Hello]]      | 50     |       |
 | Jan 18   | [[Code]]       | 100    |       |
