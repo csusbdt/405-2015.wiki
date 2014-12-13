@@ -42,7 +42,6 @@ I chose Node.js for the following reasons:
 An important idea to keep in mind when working with Node.js 
 is that it is an event-based API that is accessed from a single thread.
 This is also true of working with Javascript in the browser.
-
 Event-based APIs complicate the programming of simple applications but
 simplify the design of applications with potential concurrency issues.
 
