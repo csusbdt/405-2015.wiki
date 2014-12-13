@@ -150,6 +150,12 @@ After verifying the app runs in the local environment, test the app in the remot
 
     ~/405/heroku/scripts/remote.sh
 
+Andrew Yenalavitch made the following comment about this step within a Windows environment:
+
+> For the Heroku assignment, copying the local database via the pg:push command in remote.bat would not work for me in Windows. Whenever I checked the database with pg:info, the tables would always be 0.  Using pg:pull would result in an empty database.  I was able to successfully connect to the database with pg:psql and run the sql commands manually.  Apparently the pg:push command currently has issues in Windows according to the dev:
+http://stackoverflow.com/a/26046916
+
+
 Run the following commands to deploy the application into the remote environment.
 
 ~~~~
