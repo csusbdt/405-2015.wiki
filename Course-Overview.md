@@ -36,16 +36,12 @@ I chose Node.js for the following reasons:
 * Students can focus on learning one language for client and server programming: Javascript.
 * Node.js is becoming more widely used.
 
-I believe there are two major factors behind the growth of Node.js in the industry.
-First, client-side developers are already familiar with Javascript, 
-so it gives them a natural route to working on the server-side as well.
-Second, Node.js programs are very efficient compared to other approaches 
-such as PHP, .NET, Java, Ruby, Python, etc.
-This is due to the use of Google's highly optimized V8 Javascript engine.
+An important idea to keep in mind when working with Node.js 
+is that it is an event-based API that is accessed from a single thread.
+This is also true of working with Javascript in the browser.
 
-Another benefit of Node.js is that provides an event-based API that is 
-accessed from a single thread.
-This simplifies that the design of applications with potential concurrency issues.
+Event-based APIs complicate the programming of simple applications but
+simplify the design of applications with potential concurrency issues.
 
 ## How to submit work
 
