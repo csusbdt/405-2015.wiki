@@ -33,7 +33,7 @@ which is a Javascript-based server-side execution environment.
 
 I chose Node.js for the following reasons:
 
-* Students can focus on learning one language: Javascript.
+* Students can focus on learning one language for client and server programming: Javascript.
 * Node.js is becoming more widely used.
 
 I believe there are two major factors behind the growth of Node.js in the industry.
