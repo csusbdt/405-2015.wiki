@@ -34,7 +34,10 @@ which is a Javascript-based server-side execution environment.
 I chose Node.js for the following reasons:
 
 * Students can focus on learning one language for client and server programming: Javascript.
-* Node.js is becoming more widely used.
+* Learning Javascript on the server side will help students improve their understanding of
+  Javascript on the client side.
+* It allows for exercises that expose students to relatively low-level details,
+  such as HTTP headers, character encodings, and compression.
 
 An important idea to keep in mind when working with Node.js 
 is that it is an event-based API that is accessed from a single thread.
