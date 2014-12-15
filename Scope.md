@@ -140,7 +140,11 @@ __mod1.js__
 var x = 3;
 var y = 3;
 exports.x = x;
-main1.js
+~~~~
+
+__main1.js__
+
+~~~~
 var mod1 = require('./mod1');
 console.log(mod1.x === 3);
 console.log(mod1.y === undefined);
