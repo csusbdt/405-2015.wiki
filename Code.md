@@ -110,7 +110,10 @@ Each time you run the program, it should generate 100 different colors values.
 
 Each time you run the program it should generate a different
 set of color values.  The color values should be generated as 
-6 equally likely hexadecimal digits.
+6 equally likely hexadecimal digits, which means that the probably
+of each hexadecimal digit is the same.  For the purpose
+of this assignment, you can assume that the floating point
+numbers produced by Math.random() are equally likely numbers between 0.0 and 1.0
 
 Send the output to the console by calling console.log.  You can view the HTML
 document that you generate by redirecting standard output to a file as follows.
