@@ -113,7 +113,8 @@ set of color values.  The color values should be generated as
 6 equally likely hexadecimal digits, which means that your code
 should produce each hexadecimal digit with the same probability. 
 For the purpose of this assignment, you can assume that the floating point
-numbers produced by Math.random() are equally likely numbers between 0.0 and 1.0.
+numbers produced by [Math.random()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/random) 
+are equally likely numbers between 0.0 and 1.0.
 
 Send the output to the console by calling console.log.  You can view the HTML
 document that you generate by redirecting standard output to a file as follows.
