@@ -110,8 +110,8 @@ Each time you run the program, it should generate 100 different colors values.
 
 Each time you run the program it should generate a different
 set of color values.  The color values should be generated as 
-6 equally likely hexadecimal digits, which means that your code
-should produce each hexadecimal digit with the same probability. 
+6 equally likely hexadecimal digits, which means they should 
+appear with the same probability.
 For the purpose of this assignment, you can assume that the floating point
 numbers produced by [Math.random()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/random) 
 are equally likely numbers between 0.0 and 1.0.
