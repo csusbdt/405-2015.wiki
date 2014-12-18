@@ -319,3 +319,7 @@ Compile and install revisions to the system.
     ant installd
 
 Add a call to console.log from within your client Javascript to verify that output gets directed to the Android log. Then start (or restart) your Web application server. When you launch the application on your testing device, look at the logging output.
+
+_Note provided by Andrew Yenalavitch_
+
+Certain mobile devices will not output console.log() javascript calls to logcat.  I was emulating a "Nexus One" and was getting no logging, but switched to "3.2" QVGA" and the logging works.  This is with Android 5.0 API v21.
