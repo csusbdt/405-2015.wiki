@@ -322,4 +322,4 @@ Add a call to console.log from within your client Javascript to verify that outp
 
 _Note provided by Andrew Yenalavitch:_
 
-Certain mobile devices will not output console.log() javascript calls to logcat.  I was emulating a "Nexus One" and was getting no logging, but switched to "3.2" QVGA" and the logging works.  This is with Android 5.0 API v21.
+Certain mobile devices will not output console.log() javascript calls to logcat.  I was emulating a _Nexus One_ and was getting no logging, but switched to _3.2" QVGA_ and the logging works.  This is with Android 5.0 API v21.
