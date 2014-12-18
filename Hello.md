@@ -12,18 +12,12 @@ This course will show you how to build Web applications using Node.js and CouchD
 
 <p>
 Create folder <em>~/405/hello</em> to store the results of your work on this assignment.
-When you are finished with this assignment, this folder should contain the following files.
+When you are finished with this assignment, this folder should contain the following file.
 </p>
 
 <ul>
-<li>README.md</li>
 <li>example.js</li>
 </ul>
-
-<p>
-In README.md add a statement that describes the status of your work on this assignment.
-For example, you can write "I completed the assignment" or "
-</p>
 
 <h2>Install Node.js</h2>
 
@@ -39,7 +33,7 @@ Node.js is installed on the lab computers in JB 358 and 359.
 When you install Node.js, the Node Package Manager (NPM) 
 also gets installed along with it.
 NPM is used to install publicly available modules (Node.js libraries).
-We will not use npm in this course.
+We will not use NPM in this course.
 </p>
 
 <h2>Read</h2>
@@ -62,12 +56,13 @@ and do the experiment described in it.
 </p>
 
 <p>
-After running the server program, visit the following URL to test: 
+After running the server program described in the experiment, 
+visit the following URL to test: 
 <a href="http://127.0.0.1:8124/">http://127.0.0.1:8124/</a>.
 </p>
 
 <p>
-IP address 127.0.0.1 is a special address that represents the <em>localhost</em>,
+The IP address 127.0.0.1 is a special address that represents the <em>localhost</em>,
 which is the computer you are working on.
 </p>
 
@@ -79,12 +74,11 @@ to <em>Goodbye World</em> and then test your modifications.
 
 Change the port number from 8124 to 5000 and then test this change.
 
-Add the files <em>README.md</em> and <em>example.js</em> 
+Add the file <em>example.js</em> 
 to the <em>hello</em> folder and commit and push changes.
 
 ~~~~
 cd ~/405
-git add hello/README.md
 git add hello/example.js
 git commit -m "completed hello"
 git push
