@@ -91,7 +91,7 @@ _Under OS X and Linux ..._
 <br>
 _Under Windows ..._
 
-    set x="Hello there." &amp; node process
+    set x="Hello there." & node process
 
 <br>
 The ability to access environmental variables through process.env is useful for running a system with different parameters, such as database connection strings, passwords, URLs, etc. This allows developers to run the system in testing, staging and production environments without modifying the source code.
