@@ -77,6 +77,18 @@ Writing a program to produce required behavior is not good enough for a full sco
 
 Keep in mind that tabs display differently in different viewing and editing tools.  This is a problem if you mix spaces with tabs to achieve indentation.  If you use tabs, then make sure that you do not use spaces anywhere in your code to achieve indentation.
 
+## How to submit work
+
+In general, each assignment in the course will correspond to a folder in your git repository.
+You submit work by pushing this assignment folder into your remote Git repository
+and then sending me an email to let me know you are submitting the assignment.
+After you submit work on an assignment for evaluation, I am willing to discuss with you the reasons for the
+score you receive, but I will not accept additional work in order to improve your score on the assignment.
+
+## Plagiarism
+
+You should do the coding assignments on your own without copying code from other students or outside sources. If you see a situation where you think it is OK to embed the work of another in your program, than include a note in your source code that identifies the source of the code and send me an email to check whether this is acceptable for the purpose of completing an assignment.
+
 ## Grading
 
 Your score will be computed by dividing the total of all points earned by the total possible points. The following scale will be used to assign a letter grade. 
