@@ -62,7 +62,8 @@ Add an img element to your web page that loads an image named image.png from you
 
 There are many ways to return the image from the server, but for this assignment you should create a module similar to root.js that does the job. Call the module file image.js. In addition to creating the image module, you will need to modify the main module to call the handle function of the image module when the url of the request object equals /image.png.
 
-When you send your image data to the client, set the Content-Type to image/png.
+When you send your image data to the client, set the Content-Type to image/png and
+the Content-Length header with the number of bytes comprising the image data.
 
 Similar to the root module, the image module will have an init function that reads file contents into memory when the server starts.
 
