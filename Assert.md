@@ -1,6 +1,6 @@
 The purpose of this assignment is to improve your understanding of type coercion in Javascript and the assert module in Nodejs.
 
-[A good source of information about Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) is available through the Mozilla Developer Network.
+[A good source of information about Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) is available through the Mozilla Developer Network.  [Truthy and Falsy: When All is Not Equal in JavaScript](http://www.sitepoint.com/javascript-truthy-falsy/) is a short article the describing some quirky properties in Javascript related to testing for equality.  You should consult with these and other sources of information about Javascript when you do this and other assignments in this course.
 
 Javascript typically runs inside a browser. Inside this runtime environment, programs can access functionality defined as part of the Javascript language and additional functionality provided by the browser. For example, _Error_ is a constructor function that is part of the Javascript language, however _XMLHttpRequest_ is a constructor function that is not part of the language but provided by the application programming interface (API) of browsers.
 
