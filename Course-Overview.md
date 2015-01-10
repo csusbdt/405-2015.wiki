@@ -62,6 +62,16 @@ score you receive, but I will not accept additional work in order to improve you
 
 You should do the coding assignments on your own without copying code from other students or outside sources. If you see a situation where you think it is OK to embed the work of another in your program, than include a note in your source code that identifies the source of the code and send me an email to check whether this is acceptable for the purpose of completing an assignment.
 
+## Getting Help
+
+In addition to attending the optional lab sessions,
+you can also get help in this course from Andrew Brinker.
+Here are the times and places you can meet Andrew. 
+(These times are subject to change.)
+
+* Office Hours: Wednesdays 2-4, JB 540
+* Tutoring Hours: Tuesdays and Thursdays 12-4, either JB 358 or 359 (depending on what's open).
+
 ## Submitting Your Work
 
 You do not need to submit anything for this assignment.
