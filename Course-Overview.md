@@ -60,7 +60,7 @@ score you receive, but I will not accept additional work in order to improve you
 
 ## Plagiarism
 
-You should do the coding assignments on your own without copying code from other students or outside sources. If you see a situation where you think it is OK to embed the work of another in your program, than include a note in your source code that identifies the source of the code and send me an email to check whether this is acceptable for the purpose of completing an assignment.
+You should do the coding assignments on your own without copying code from other students or outside sources. If you see a situation where you think it is OK to embed the work of another in your program, then include a note in your source code that identifies the source of the code and send me an email to check whether this is acceptable for the purpose of completing an assignment.
 
 ## Getting Help
 
