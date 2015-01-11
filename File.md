@@ -68,7 +68,7 @@ the Content-Length header with the number of bytes comprising the image data.
 Similar to the root module, the image module will have an init function that reads file contents into memory when the server starts.  The init function should take a callback function to call when the file has been
 read into memory.
 
-Have the code in main.js call '''server.listen(5000)''' only after
+Have the code in main.js call __server.listen(5000)__ only after
 both init methods invoke their callback functions.  You'll need to think carefully about how to do this
 because it isn't trivial.
 
