@@ -65,6 +65,11 @@ There are many ways to return the image from the server, but for this assignment
 When you send your image data to the client, set the Content-Type to image/png and
 the Content-Length header with the number of bytes comprising the image data.
 
-Similar to the root module, the image module will have an init function that reads file contents into memory when the server starts.
+Similar to the root module, the image module will have an init function that reads file contents into memory when the server starts.  The init function should take a callback function to call when the file has been
+read into memory.
+
+Have the code in main.js call '''server.listen(5000)''' only after
+both init methods invoke their callback functions.  You'll need to think carefully about how to do this
+because it isn't trivial.
 
 Run and test with a browser.
