@@ -10,9 +10,9 @@ If you have not received your clone command yet, wait for me to send it to you. 
 
 ## Local repository assumption
 
-In the course web pages, I assume that you have cloned your remote repository into a folder named "441" that is located in your home directory. In the instructions, I may refer to this folder with the path `~/441`. The tilde character `~` designates your home directory. (Note that the terms "directory" and "folder" mean the same thing.)
+In the course web pages, I assume that you have cloned your remote repository into a folder named "405" that is located in your home directory. In the instructions, I may refer to this folder with the path `~/405`. The tilde character `~` designates your home directory. (Note that the terms "directory" and "folder" mean the same thing.)
 
-The folder `~/441` is called a _working folder_ because it contains a subfolder named `.git` -- which is actually your local repository -- along with the files and folders that comprise the branch you have currently checked out.
+The folder `~/405` is called a _working folder_ because it contains a subfolder named `.git` -- which is actually your local repository -- along with the files and folders that comprise the branch you have currently checked out.
 
 ## Pushing Changes
 
