@@ -65,7 +65,7 @@ You should do the coding assignments on your own without copying code from other
 ## Getting Help
 
 In addition to attending the optional lab sessions,
-you can also get help in this course from Andrew Brinker.
+you can also get help in this course from Andrew Brinker (email: brinkera@coyote.csusb.edu).
 Here are the times and places you can meet Andrew. 
 (These times are subject to change.)
 
