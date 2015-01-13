@@ -81,7 +81,7 @@ _ssh-add_ to load your keys into the SSH agent.__
 
     ssh-add
 
-## Email your pubic key to me
+## Email your public key to me
 
 Copy the contents of id_rsa.pub into the clipboard and paste it
 into an email to your instructor.
