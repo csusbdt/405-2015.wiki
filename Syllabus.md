@@ -7,7 +7,7 @@
   <dt>Textbook</dt>        <dd>Various readings available for free on the Web</dd>
   <dt>Instructor</dt>      <dd>Dr. David Turner</dd>
   <dt>Email</dt>           <dd>dturner@csusb.edu</dd>
-  <dt>Office hours</dt>    <dd>TBA, JB 340</dd>
+  <dt>Office hours</dt>    <dd>Mon. 3:30 - 4:00, JB 340 <br>Tue 2:00 - 5:00 <br> Wed 3:30 - 4:00, JB 340</dd>
   <dt>Course website</dt>  <dd><a href="http://github.com/csusbdt/405-2015/wiki">http://github.com/csusbdt/405-2015/wiki</a><dd>
   <dt>Grade Sheet</dt>     <dd><a href="https://docs.google.com/spreadsheet/pub?key=0Aq3la2PXzB0YdGRYUzE5WGJHejlGeThsVDNkM0xKMWc&single=true&gid=1&output=html">grade sheet</a></dd>
   <!--dt>Google group</dt>    <dd><a href="http://groups.google.com/d/forum/405-2015">405-2015</a></dd-->
