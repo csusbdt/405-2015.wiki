@@ -178,5 +178,5 @@ Notice that the callback the geturl takes follows the error convention described
 Also notice that the callback takes as its second argument the content that was
 retrieved from the url.
 
-Rework the geturl function of the util module so it works correctly with the
+Rework the util module so it works correctly with the
 test code provided above.  Do not change the test code provided.
