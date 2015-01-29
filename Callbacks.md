@@ -166,6 +166,14 @@ geturl function in your util module.
 ~~~~
 var util = require('./util');
 
+util.geturl('http://a.bad.domainname/index.html', function(err, content) {
+        if (err) {
+                console.log(err);
+        } else {
+                console.log(content);
+        }
+});
+
 util.geturl('http://www.google.com/index.html', function(err, content) {
         if (err) {
                 console.log(err);
