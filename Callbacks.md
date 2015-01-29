@@ -177,7 +177,8 @@ util.geturl('http://www.google.com/index.html', function(err, content) {
 
 Notice that the callback the geturl takes follows the error convention described above.
 Also notice that the callback takes as its second argument the content that was
-retrieved from the url.
+retrieved from the url.  Inside util.geturl, you will need to concatenate the chunks of data
+as they arrive and pass the accumulated data to the callback after the entire response is received.
 
 Rework the util module so it works correctly with the
 test code provided above.  Do not change the test code provided.
