@@ -71,6 +71,10 @@ Study the following documentation to understand the above code.
 * http://nodejs.org/api/http.html#http_http_incomingmessage
 * http://nodejs.org/api/stream.html#stream_class_stream_readable
 
+## Video
+
+You can optionally watch a [video presentation of this assignment](http://youtu.be/8K-aOkQcJ-s).
+
 ## Anonymous Functions
 
 Javascript allows the use of anonymous functions, which allows you to use a function definition in place of a reference to a function.  The following code shows how to rewrite the program in the previous section so that an anonymous function is used rather than the named function _onResponse_.
