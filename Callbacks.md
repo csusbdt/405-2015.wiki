@@ -132,6 +132,7 @@ function divideby(x, y, cb) {
     // If y is zero, return an instance or Error in the first argument of cb.
     // Otherwise, divide x by y and return the result in the second argument of cb
     // and set the first argument to null to indicate no error.
+}
 ~~~~
 
 You also need test code that calls divideby.  Complete the following code and
