@@ -40,7 +40,7 @@ The first argument in the on function is the name of an event and the second arg
 
 The request event listener function takes 2 arguments: a request object _req_ and a response object _res_. The request object is used to read the HTTP message data sent by the browser to the server and the response object is used to construct an HTTP response message to send from the server to the browser.
 
-There is one more thing we need to do to get a running server: tell the server to list to a port. Add the following line to do this.
+There is one more thing we need to do to get a running server: tell the server to listen to a port. Add the following line to do this.
 
     server.listen(5000);
 
