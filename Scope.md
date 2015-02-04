@@ -119,9 +119,9 @@ _Under Windows ..._
 Create a file named run.bat with the following contents.
 
 ~~~~
-set x="Do you like my hat?"   ^
-set y="No I don't."           ^
-set z=42                      ^
+set x="Do you like my hat?"
+set y="No I don't."
+set z=42
 node process
 ~~~~
 
