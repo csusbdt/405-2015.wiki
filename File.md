@@ -73,3 +73,7 @@ both init methods invoke their callback functions.  You'll need to think careful
 because it isn't trivial.
 
 Run and test with a browser.
+
+## Video
+
+* [Recorded presentation on the File Assignment](http://youtu.be/HSHULg201YM)
