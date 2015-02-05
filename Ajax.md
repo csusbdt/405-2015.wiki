@@ -23,6 +23,10 @@ In the server code, return the string "hello ajax" for requests for `/message`. 
 
 No init function is needed for the message module.
 
+## Video
+
+* [Recorded presentation on the Ajax Assignment](http://youtu.be/jWCkdjIUZa4)
+
 ## Extra Reading
 
 An important topic not dealt with by the sample code in this course is
