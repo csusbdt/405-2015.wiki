@@ -30,8 +30,12 @@ function replyError(res) {
 };
 
 function replyNotFound(res) {
-  res.writeHead(404);
-  res.end('not found');
+  try {
+    res.writeHead(404);
+    res.end('not found');
+  } catch (err) {
+    console.error('Error sending response with code 404.');
+  }
 }
 
 function handleRequest(req, res) {
