@@ -105,3 +105,4 @@ The alternative to sending data with chunked encoding is to set a Content-Length
 ## Video
 
 * [Recorded presentation on the Buffers Assignment](http://youtu.be/bYPekNC3Fig)
+* Note: After I made the video, I adjusted __replyNotFound__ in these instructions to include exception catching.
