@@ -64,5 +64,5 @@ in which case you let your message module handle the request.
 If the incoming request is for /, then redirect the browser to /index.html.
 (See code give above.)
 If the incoming request is not for /message or for /, then let st handle the request.
-This means requests for your image will be done with /image.png
-and not with /static/image.png.
+This means requests for your image will be requested with the path _/image.png_
+and not with path _/static/image.png_ even though image.png is stored in the folder named static.
