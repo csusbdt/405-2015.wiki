@@ -55,6 +55,9 @@ In main.js, use the following code to redirect requests for / to /index.html.
     });
     res.end();
 
+Alternatively, you can configure st to return index.html when the root resource is requested 
+(requests for '\').  See the st documentation or lecture video to see how this is done.
+
 When you create an instance of st to handle your static content,
 make sure that it uses caching and keeps static files resident in memory.
 
@@ -63,6 +66,12 @@ This means you should first check if the incoming request is for /message,
 in which case you let your message module handle the request.
 If the incoming request is for /, then redirect the browser to /index.html.
 (See code give above.)
+Alternatively, you can configure st to return index.html when the root resource is requested 
+(requests for '\').
 If the incoming request is not for /message or for /, then let st handle the request.
 This means requests for your image will be requested with the path _/image.png_
 and not with path _/static/image.png_ even though image.png is stored in the folder named static.
+
+## Lecture Video
+
+* [Recorded presentation on this assignment](http://youtu.be/MNqkEZQ1a5Q)
