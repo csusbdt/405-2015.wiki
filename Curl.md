@@ -10,7 +10,7 @@ Create a directory named curl for the work you do for this assignment. At the en
 
 ## Instructions
 
-Install curl if you don't already have it. If you are on Windows, see [How do I install and use cURL on a Windows machine?](http://guides.instructure.com/s/2204/m/4214/l/83393-how-do-i-install-and-use-curl-on-a-windows-machine)
+Install curl if you don't already have it. If you are on Windows, it is complicated to install curl.  If you want to save time, just use curl on the Linux machines in the lab.
 
 Read about curl and experiment.
 
