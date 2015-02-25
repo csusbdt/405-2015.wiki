@@ -102,7 +102,13 @@ _It is essential to learn Web developer tools for at least one browser._
 
 The alternative to sending data with chunked encoding is to set a Content-Length header. The content length header tells the receiving end exactly how many bytes are included in the body of the HTTP message. Research the HTTP Content-Length header and then modify the root module to send the content type instead of the chunked encoding. I will evaluate your work on this assignment by whether your server code runs correctly with the Content-Length header and satisfies the code readability criteria described in the syllabus.  Setting the Content-Length header significantly boosts performance in Node.js.  (See [High Performance JavaScript with Trevor Norris](http://youtu.be/jsiqvXi3qSA).)
 
+Note: it is possible that the size of the buffer object is larger than the data it holds.
+To guard against this possibility, use the following to determine and store the content length.
+
+    var contentLength = Buffer.byteLength(body.toString(), 'utf-8');
+
 ## Video
 
 * [Recorded presentation on the Buffers Assignment](http://youtu.be/bYPekNC3Fig)
 * Note: After I made the video, I adjusted __replyNotFound__ in these instructions to include exception catching.
+* After I made the video, I added the above note on contentLength.  You should use the computed contentLength in your code.
