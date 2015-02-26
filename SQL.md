@@ -102,3 +102,7 @@ Create file ~/405/sql/examples.sql that contains a script that demonstrates the 
 You should be able to run this script as follows (assuming you created a database named _sam_).
 
     psql -h localhost -d sam -f examples.sql
+
+## Video
+
+* [Recorded presentation on this assignment](http://youtu.be/mpuvMrbl6Sw)
