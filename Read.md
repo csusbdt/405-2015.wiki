@@ -119,7 +119,8 @@ Replace the stub code in db.js with the following code.
 ~~~~
 var pg = require('pg');
 
-var url = 'postgres://localhost/read'; // If on Windows, use 'postgres://postgres@localhost/gift'
+var url = 'postgres://localhost/read'; 
+// If on Windows, use 'postgres://postgres@localhost/read' or 'postgres://username:password@localhost/read' 
 
 exports.getString = function(id, cb) {
   pg.connect(url, function(err, client, done) {
