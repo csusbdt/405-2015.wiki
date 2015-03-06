@@ -112,9 +112,7 @@ Add commands to a file named _init.sql_ to create a table called _strings_ with 
 
 ## Step Three: Complete the Database Module
 
-Replace the stub code in db.js with the following code.
-
-(On Windows, replace 'postgres://localhost/gift' with 'postgres://postgres@localhost/gift' in the following.)
+Replace the stub code in db.js with the following code.  On Windows, you may need to try different connection string, such as 'postgres://postgres@localhost/read' or 'postgres://username:password@localhost/read'.
 
 ~~~~
 var pg = require('pg');
