@@ -22,6 +22,8 @@ Do the following to install the pg module.
 
 The above command stores the module inside the folder ~/405/node_modules that already exists in your repository.
 
+The above command sometimes fails under Windows displaying an error message with a file system path to a directory that ends with _AppData\npm_.  To fix the problem, run a terminal window as administrator and create the npm folder under AppData.  Then try the npm install command again.
+
 ## Step One: Create Stubs
 
 In this step we create a partially implemented module named db that provides a layer of abstraction between the request handlers and the database. The db module exports a single function named getMessage. We also modify message.js, the module that handles requests for the message. Actual interaction with the database will be done in a later step.
