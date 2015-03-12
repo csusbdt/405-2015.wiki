@@ -22,7 +22,7 @@ Do the following to install the pg module.
 
 The above command stores the module inside the folder ~/405/node_modules that already exists in your repository.
 
-The above command sometimes fails under Windows displaying an error message with a file system path to a directory that ends with _AppData\npm_.  To fix the problem, run a terminal window as administrator and create the npm folder under AppData.  Then try the npm install command again.
+The above command sometimes fails under Windows, displaying an error message with a path to a directory that ends with _AppData\npm_.  To fix the problem, run a terminal window as administrator and create the npm folder under AppData.  Then try the npm install command again.
 
 ## Step One: Create Stubs
 
