@@ -138,3 +138,7 @@ exports.getString = function(id, cb) {
 ~~~~
 
 Test that the browser gets the current message from our server and the server code runs without error.
+
+If you have trouble connecting to the database, try creating a user named postgres as follows:
+
+    createuser postgres --superuser
