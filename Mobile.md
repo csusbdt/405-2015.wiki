@@ -310,6 +310,8 @@ public class MainActivity extends Activity
 
 Change the last line of the code to match the IP address of your computer. To determine your IP under Linux and OS X, use the ifconfig command. To determine your IP under Windows, use the ipconfig command.
 
+If you are working on a lab computer, you should use post 1989 rather than 5000 because port 1989 is open to outside connections but other ports are not.  You'll need to change the server code as well.
+
 With the above code, there are 2 ways to write to the Android log. First, from inside the Java source code, make calls to the static functions of the Log class. Second, from inside the client Javascript, make calls to console.log. To test this, run the following 2 commands before running the application on your test device. The first command clears the log file. The second command starts a process that displays lines written to the log file, filtered to include only those lines associated with the tag cse405. See [Reading and Writing Logs](http://developer.android.com/tools/debugging/debugging-log.html) for more information.
 
     adb logcat -c
