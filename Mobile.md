@@ -48,7 +48,8 @@ export PATH=$PATH:/share/android-sdks/platform-tools
 
 Don't forget to restart your terminal session to make sure the new settings are loaded. You might need to logout and log back in again.
 
-On Mac OS X, you might have version issues with Java.  In this case, install Java 1.6 from [here](https://support.apple.com/kb/DL1572?locale=en_US). 
+Under Mac OS X, if you get the error __"no java runtime present requesting install android sdk"__, then download Java from [here](https://support.apple.com/kb/DL1572?locale=en_US). 
+See [discussion of bug](http://forums.xamarin.com/discussion/26263/java-runtime-environment-error-code-after-clean-install-yosemite-xamarin-studio).
 
 Run the Android SDK Manager as follows.
 
