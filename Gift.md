@@ -10,7 +10,7 @@ The starting point for this assignment is the code you developed for the gems as
 
 ## Instructions
 
-Extend your gems application (the one with the game screen) so that users can gift gems to each other. For simplicity, send only a single gem at a time. Add the gifting functionality to the application through an additional screen that the user navigates to.
+Extend your gems application (the one with the game screen) so that users can gift gems to each other. For simplicity, send only a single gem at a time. Add a gift button to the menu screen that will send the user to an additional screen (the gift screen) that allows the user to gift a gem to another user.
 
 The gifting screen should have the following 3 controls:
 
@@ -29,3 +29,5 @@ Your code needs to handle the possibility of version conflicts at several points
 * The server continues to handle A's request by trying to write a new version of B's row based on a version number of 100. The update will fail because no row will be found with the B's id and with a version of 100.
 
 In the above scenario, A's request to gift a gem fails when the server tries to update B's document because it has an old version number. Our strategy in this and similar situations is to ask the user to try again. For this to be fair to the user, we should try to add a gem to B's account before subtracting a gem from A's account. If the update to B's account succeeds and then the update to A's account fails, then A is not charged for a gem that gets transferred to B. In a game application, this is probably a better outcome than the other way around, where A is charged a gem that B never gets. For this reason, we should update the gift recipient's document first, and if that succeeds, update the gift giver's document. If we want to guard against this outcome, we would need to either use database transitions or add more complex code that guarantees that the 2 updates occur as a single transaction that succeeds as a whole or fails as a whole. The resulting the application would run more slowly and consume more network and hardware resources. For a game, these additional costs are likely to be unjustified.  Also, if there are a lot of users it is possible that all the data can not be stored on a single database server.  In this case, the data would need to be organized as shards distributed across multiple servers.  Implementing transactions in this context is complex and expensive.
+
+Additionally, make sure you check that the gift recipient is a valid user and that the sender has a gem to send.
